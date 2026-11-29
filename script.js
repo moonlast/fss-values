@@ -1044,7 +1044,7 @@ function getTokenMultiplier(numericValue) {
     if (numericValue >= 64999) return 3.25;
     if (numericValue >= 37001) return 3.15;
     if (numericValue >= 33001) return 3.1;
-    return 2.1;
+    return 2.25;
 }
 
 const TOKEN_ICON = "https://tr.rbxcdn.com/180DAY-856c7b5695f735c2580bd299923d1a42/420/420/Image/Png/noFilter";
