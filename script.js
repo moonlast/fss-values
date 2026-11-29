@@ -1037,13 +1037,12 @@ const ITEMS = [
 // 1.5 TOKEN CALCULATIONS
 // =============================================================
 function getTokenMultiplier(numericValue) {
-    if (numericValue >= 849000) return 7.25;
-    if (numericValue >= 180000) return 6.8;
-    if (numericValue >= 141000) return 6.15;
-    if (numericValue >= 130000) return 5.275;
+    if (numericValue >= 849000) return 7.5;
+    if (numericValue >= 180000) return 6.5;
+    if (numericValue >= 130000) return 5;
     if (numericValue >= 100001) return 4.35;
     if (numericValue >= 64999) return 3.25;
-    if (numericValue >= 37001) return 3.5;
+    if (numericValue >= 37001) return 3.15;
     if (numericValue >= 33001) return 3.1;
     return 2.1;
 }
