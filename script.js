@@ -577,7 +577,7 @@ const ITEMS = [
         value: "45K", range: "[N/A]", stability: "Stable", demand: 3,
         rarityScore: 4, rarity: "Limited",
         origin: "WC26 Event", tier: "mid",
-        image: "/images/suncard.png",
+        image: "/images/argentinasuncard.png",
         numericValue: 45000
     },
     {
