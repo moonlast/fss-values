@@ -147,7 +147,7 @@ const ITEMS = [
     {
         name: "Party Time",
         customId: "99571085238770",
-        value: "242.5K", range: "[N/A]", stability: "Stable", demand: 5,
+        value: "242.5K", range: "[N/A]", stability: "Unstable", demand: 5,
         rarityScore: 6, rarity: "Legendary",
         origin: "Limited Quantity Code", tier: "high",
         image: "https://tr.rbxcdn.com/180DAY-7114b0ad6050b37eeecefe238138b4f0/420/420/Image/Webp/noFilter",
