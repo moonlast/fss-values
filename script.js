@@ -121,7 +121,7 @@ const ITEMS = [
     {
         name: "Sakura Spirit",
         value: "335K", range: "[N/A]", stability: "Doing Well", demand: 5,
-        rarityScore: 7, rarity: "Limited",
+        rarityScore: 8, rarity: "Limited",
         origin: "Credit Shop", tier: "high",
         image: "/images/sakuraspirit.png",
         numericValue: 335000
@@ -134,32 +134,32 @@ const ITEMS = [
         image: "/images/sunbathing.png",
         numericValue: 295000
     },
-    {
-        name: "Pumpkin Wristband",
-        value: "260K", range: "[N/A]", stability: "Underpaid", demand: 3,
-        rarityScore: 7, rarity: "Limited",
-        origin: "Limited Quantity Code", tier: "high",
-        image: "/images/pumpkinband.png",
-        numericValue: 270000
+    { 
+        name: "EzraArcanum Developer Set", 
+        stability: "Doing Well", demand: 4, rarityScore: 7, 
+        rarity: "Limited", origin: "Gold Pack & Free Pack", 
+        tier: "high", isDual: true, new: true,
+        items: [
+            { name: "EzraArcanum Card", value: "295K", image: "/images/ezracard.png", numericValue: 250000 },
+            { name: "EzraArcanum Frame", value: "110K", image: "/images/ezraframe.png", numericValue: 105000 }
+        ] 
     },
     {
         name: "Party Time",
         customId: "99571085238770",
-        value: "255K", range: "[N/A]", stability: "Stable", demand: 5,
+        value: "242.5K", range: "[N/A]", stability: "Stable", demand: 5,
         rarityScore: 6, rarity: "Legendary",
         origin: "Limited Quantity Code", tier: "high",
         image: "https://tr.rbxcdn.com/180DAY-7114b0ad6050b37eeecefe238138b4f0/420/420/Image/Webp/noFilter",
-        numericValue: 255000
+        numericValue: 242500
     },
-    { 
-        name: "EzraArcanum Developer Set", 
-        stability: "Fluctuating", demand: 4, rarityScore: 7, 
-        rarity: "Limited", origin: "Gold Pack & Free Pack", 
-        tier: "high", isDual: true, new: true,
-        items: [
-            { name: "EzraArcanum Card", value: "250K", image: "/images/ezracard.png", numericValue: 250000 },
-            { name: "EzraArcanum Frame", value: "105K", image: "/images/ezraframe.png", numericValue: 105000 }
-        ] 
+    {
+        name: "Pumpkin Wristband",
+        value: "235K", range: "[N/A]", stability: "Underpaid", demand: 3,
+        rarityScore: 7, rarity: "Limited",
+        origin: "Limited Quantity Code", tier: "high",
+        image: "/images/pumpkinband.png",
+        numericValue: 235000
     },
     {
         name: "Orange Dance",
@@ -187,11 +187,11 @@ const ITEMS = [
     },
     {
         name: "Devil's Gift",
-        value: "190K", range: "[N/A]", stability: "Overpaid", demand: 5,
+        value: "195K", range: "[N/A]", stability: "Overpaid", demand: 5,
         rarityScore: 6, rarity: "Exotic",
         origin: "Limited Quantity Code", tier: "high",
         image: "https://tr.rbxcdn.com/180DAY-4694b2e973dce652ac90d2956beca69b/420/420/Model/Webp/noFilter",
-        numericValue: 190000
+        numericValue: 195000
     },
     {
         name: "Penguin Dance",
@@ -218,14 +218,6 @@ const ITEMS = [
         numericValue: 162500
     },
     {
-        name: "Penguin Slide",
-        value: "155K", range: "[N/A]", stability: "Stable", demand: 5,
-        rarityScore: 5, rarity: "Limited",
-        origin: "Robux Pack", tier: "high",
-        image: "https://tr.rbxcdn.com/180DAY-83183faeca6714bcd6130fa695a78d31/420/420/Image/Webp/noFilter",
-        numericValue: 155000
-    },
-    {
         name: "Telamon's Chicken Hat",
         value: "155K", range: "[N/A]", stability: "Stable", demand: 2,
         rarityScore: 6, rarity: "Exotic",
@@ -234,12 +226,20 @@ const ITEMS = [
         numericValue: 155000
     },
     {
+        name: "Penguin Slide",
+        value: "152.5K", range: "[N/A]", stability: "Stable", demand: 5,
+        rarityScore: 5, rarity: "Limited",
+        origin: "Robux Pack", tier: "high",
+        image: "https://tr.rbxcdn.com/180DAY-83183faeca6714bcd6130fa695a78d31/420/420/Image/Webp/noFilter",
+        numericValue: 152500
+    },
+    {
         name: "67",
-        value: "142.5K", range: "[N/A]", stability: "Doing Well", demand: 6,
+        value: "147.5K", range: "[N/A]", stability: "Doing Well", demand: 6,
         rarityScore: 5, rarity: "Limited",
         origin: "Robux Pack", tier: "high",
         image: "https://tr.rbxcdn.com/180DAY-e332d112e5b4a3dc5d99db76c0b5452b/420/420/Image/Webp/noFilter",
-        numericValue: 142500
+        numericValue: 147500
     },
     {
         name: "Crown of Opulentum",
@@ -251,11 +251,11 @@ const ITEMS = [
     },
     {
         name: "Super Dodge",
-        value: "130K", range: "[N/A]", stability: "Stable", demand: 4,
+        value: "125K", range: "[N/A]", stability: "Stable", demand: 4,
         rarityScore: 5, rarity: "Limited",
         origin: "Robux Pack", tier: "high",
         image: "https://tr.rbxcdn.com/180DAY-b4c516140428840f9a23943a3df8f85f/420/420/Image/Webp/noFilter",
-        numericValue: 130000
+        numericValue: 125000
     },
 
     // ===== COLLECTOR TIER =====
@@ -643,14 +643,6 @@ const ITEMS = [
         numericValue: 33500
     },
     {
-        name: "Innocent Smiley",
-        value: "32.5K", range: "[N/A]", stability: "Doing Well", demand: 4,
-        rarityScore: 3, rarity: "Limited",
-        origin: "Robux Item", tier: "mid",
-        image: "/images/verity.png",
-        numericValue: 32500
-    },
-    {
         name: "Rivalry Dribble",
         value: "32.5K", range: "[N/A]", stability: "Stable", demand: 3,
         rarityScore: 3, rarity: "Legendary",
@@ -700,6 +692,14 @@ const ITEMS = [
     },
 
     // ===== LOW TIER =====
+    {
+        name: "Innocent Smiley",
+        value: "27.5K", range: "[N/A]", stability: "Stable", demand: 4,
+        rarityScore: 3, rarity: "Limited",
+        origin: "Robux Item", tier: "low",
+        image: "/images/verity.png",
+        numericValue: 27500
+    },
     {
         name: "FCWC Dominus",
         value: "27.5K", range: "[N/A]", stability: "Underpaid", demand: 3,
@@ -1049,7 +1049,7 @@ function getTokenMultiplier(numericValue) {
 
 const TOKEN_ICON = "https://tr.rbxcdn.com/180DAY-856c7b5695f735c2580bd299923d1a42/420/420/Image/Png/noFilter";
 const TOKEN_EMOJI = "🪙";
-const LAST_UPDATED = "Nov 27, 2026";
+const LAST_UPDATED = "Nov 30, 2026";
 
 const CUSTOM_TOKEN_VALUES = {
     "Kawaii Card": 178750,
