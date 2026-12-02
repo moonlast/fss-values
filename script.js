@@ -141,7 +141,7 @@ const ITEMS = [
         tier: "high", isDual: true, new: true,
         items: [
             { name: "EzraArcanum Card", value: "295K", image: "/images/ezracard.png", numericValue: 250000 },
-            { name: "EzraArcanum Frame", value: "110K", image: "/images/ezraframe.png", numericValue: 105000 }
+            { name: "EzraArcanum Frame", value: "110K", image: "https://tr.rbxcdn.com/180DAY-dad68af46443efec664427e770fb9192/420/420/Image/Png/noFilter", numericValue: 105000 }
         ] 
     },
     {
@@ -1105,17 +1105,18 @@ function getRarityClass(rarityString) {
 // 3. SECRET ITEMS
 // =============================================================
 const SECRET_ITEMS = [
-    { name: "Helicopter Flip ☠️", value: "50M", range: "[N/A]", stability: "Rising", fire: true, new: true, demand: 999, rarityScore: 10, rarity: "Limited", origin: "idk", tier: "secret", image: "/images/helicopterflip.png", numericValue: 50000000 },
+    // { name: "Helicopter Flip ☠️", value: "50M", range: "[N/A]", stability: "Rising", fire: true, new: true, demand: 999, rarityScore: 10, rarity: "Limited", origin: "idk", tier: "secret", image: "/images/helicopterflip.png", numericValue: 50000000 },
+    // { name: "FCWC Shoes RGB", value: "50M", range: "[N/A]", stability: "Rising", new: true, fire: true,demand: 10, rarityScore: 10, rarity: "Limited", origin: "Aura", tier: "secret", image: "/images/FCWCShoesRGBIcon.png", numericValue: 50000000}, 
     { 
-        name: "FCWC Shoes RGB", 
-        value: "50M", range: "[N/A]", stability: "Rising", 
-        new: true, fire: true,
-        demand: 10, rarityScore: 10, 
-        rarity: "Limited", origin: "Aura", 
-        tier: "secret", 
-        image: "/images/FCWCShoesRGBIcon.png", 
-        numericValue: 50000000
-    }, 
+        name: "Thanksgiving Set", 
+        stability: "-", demand: 0, rarityScore: 0, 
+        rarity: "Limited", origin: "Robux Item", 
+        tier: "secret", isDual: true, new: true,
+        items: [
+            { name: "Thanksgiving Card", value: "-", image: "/images/thanksgivingcard.png", numericValue: 0 },
+            { name: "Thanksgiving Frame", value: "-", image: "https://tr.rbxcdn.com/180DAY-843c637b2614ca4638bb377d812f51c6/420/420/Image/Webp/noFilter", numericValue: 0 }
+        ] 
+    },
     { 
         name: "Prestige Ball Skin", 
         value: "O/C", range: "[N/A]", stability: "Overpaid", 
