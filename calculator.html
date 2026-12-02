@@ -115,6 +115,38 @@
             </div>
         </div>
 
+        <!-- QUANTITY POPUP-->
+        <div class="modal-overlay" id="qtyModal">
+            <div class="modal-content qty-content" role="dialog" aria-modal="true" aria-labelledby="qtyName">
+                <div class="modal-header">
+                    <h3>Add to trade</h3>
+                    <button class="modal-close" id="qtyClose" type="button" aria-label="Close">✕</button>
+                </div>
+                <div class="qty-preview">
+                    <div class="qty-art" id="qtyArt"></div>
+                    <div class="qty-info">
+                        <div class="qty-name" id="qtyName"></div>
+                        <div class="qty-value" id="qtyValue"></div>
+                        <div class="qty-total" id="qtyTotal"></div>
+                    </div>
+                </div>
+                <div class="qty-options" id="qtyOptions"></div>
+                <div class="qty-row">
+                    <span class="qty-label">Quantity</span>
+                    <div class="qty-stepper">
+                        <button type="button" id="qtyMinus" aria-label="Decrease quantity">−</button>
+                        <input type="number" id="qtyInput" value="1" min="1" max="99" inputmode="numeric" aria-label="Quantity">
+                        <button type="button" id="qtyPlus" aria-label="Increase quantity">+</button>
+                    </div>
+                </div>
+                <div class="qty-actions">
+                    <button type="button" class="qty-back" id="qtyBack">Back</button>
+                    <button type="button" class="qty-confirm" id="qtyConfirm">Add to trade</button>
+                </div>
+            </div>
+        </div>
+
+
         <div class="footer-note">
             ⚡ values made by moon & ccc · FSS Value List
         </div>

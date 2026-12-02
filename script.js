@@ -140,8 +140,8 @@ const ITEMS = [
         rarity: "Limited", origin: "Gold Pack & Free Pack", 
         tier: "high", isDual: true, new: true,
         items: [
-            { name: "EzraArcanum Card", value: "295K", image: "/images/ezracard.png", numericValue: 250000 },
-            { name: "EzraArcanum Frame", value: "110K", image: "https://tr.rbxcdn.com/180DAY-dad68af46443efec664427e770fb9192/420/420/Image/Png/noFilter", numericValue: 105000 }
+            { name: "EzraArcanum Card", value: "295K", image: "/images/ezracard.png", numericValue: 295000 },
+            { name: "EzraArcanum Frame", value: "110K", image: "https://tr.rbxcdn.com/180DAY-dad68af46443efec664427e770fb9192/420/420/Image/Png/noFilter", numericValue: 110000 }
         ] 
     },
     {
@@ -829,8 +829,8 @@ const ITEMS = [
         rarityScore: 3, rarity: "Exotic",
         origin: "Credit Shop", tier: "low", isDual: true,
         items: [
-            { name: "Fairytale Card", value: "17.5K", image: "/images/fairycard.png", numericValue: 15000 },
-            { name: "Fairytale Frame", value: "20K", image: "https://tr.rbxcdn.com/180DAY-2dfdaec95d797bf96a661d4b005566c2/420/420/Image/Webp/noFilter", numericValue: 17500 }
+            { name: "Fairytale Card", value: "17.5K", image: "/images/fairycard.png", numericValue: 17500 },
+            { name: "Fairytale Frame", value: "20K", image: "https://tr.rbxcdn.com/180DAY-2dfdaec95d797bf96a661d4b005566c2/420/420/Image/Webp/noFilter", numericValue: 20000 }
         ]
     },
     {
@@ -1049,7 +1049,7 @@ function getTokenMultiplier(numericValue) {
 
 const TOKEN_ICON = "https://tr.rbxcdn.com/180DAY-856c7b5695f735c2580bd299923d1a42/420/420/Image/Png/noFilter";
 const TOKEN_EMOJI = "🪙";
-const LAST_UPDATED = "Nov 30, 2026";
+const LAST_UPDATED = "Dec 2, 2026";
 
 const CUSTOM_TOKEN_VALUES = {
     "Kawaii Card": 178750,
@@ -1557,7 +1557,8 @@ function getAllItemsForPicker() {
                     items.push({
                         name: sub.name, value: sub.value,
                         numericValue: sub.numericValue,
-                        image: sub.image, tier: item.tier
+                        image: sub.image, tier: item.tier,
+                        setName: item.name
                     });
                 }
             });
@@ -1706,21 +1707,176 @@ function renderModalItems(search = '') {
     }
 }
 
-function addItemToCalc(side, item) {
-    if (item.isLabel && calcItems[side].some(i => i.name === item.name)) { closeItemPicker(); return; }
-    const existing = calcItems[side].find(i => i.name === item.name && i.tier === item.tier);
-    if (existing) existing.qty = (existing.qty || 1) + 1;
-    else calcItems[side].push({ ...item, qty: 1 });
-    closeItemPicker();
-    renderCalcItems();
-    updateCalcTotals();
-}
 
 function removeItemFromCalc(side, index) {
     calcItems[side].splice(index, 1);
     renderCalcItems();
     updateCalcTotals();
 }
+
+const MAX_QTY = 99;
+let qtyState = null; // { side, item, set, mode: 'single' | 'set' }
+
+// If the picked item is the Card or Frame of a set, return that set's data (otherwise null)
+function getSetForItem(item) {
+    if (!item.setName) return null;
+    const set = ITEMS.find(i => i.isDual && i.name === item.setName);
+    if (!set || set.items.length !== 2 || !set.items.every(s => s.numericValue > 0)) return null;
+    return {
+        name: set.name,
+        tier: set.tier,
+        parts: set.items.map(s => ({ name: s.name, value: s.value, numericValue: s.numericValue, image: s.image }))
+    };
+}
+
+// Token value of one calculator entry (a set = the sum of its pieces)
+function getEntryTokenValue(item) {
+    if (item.isSet) return item.parts.reduce((sum, p) => sum + (getTokenValue(p) || 0), 0) || null;
+    return getTokenValue(item);
+}
+
+function clampQty(v) {
+    const n = parseInt(v, 10);
+    if (isNaN(n) || n < 1) return 1;
+    return Math.min(n, MAX_QTY);
+}
+
+// The Card on top-left and the Frame on bottom-right, like the cards on the main page
+function buildSetStack(parts) {
+    const stack = document.createElement('div');
+    stack.className = 'calc-set-stack';
+    parts.forEach((p, i) => {
+        const img = document.createElement('img');
+        img.className = i === 0 ? 'set-card' : 'set-frame';
+        img.src = p.image || '';
+        img.alt = p.name;
+        stack.appendChild(img);
+    });
+    return stack;
+}
+
+function addEntryToCalc(side, entry, qty) {
+    const existing = calcItems[side].find(i =>
+        i.name === entry.name && i.tier === entry.tier && !!i.isSet === !!entry.isSet);
+    if (existing) existing.qty = Math.min((existing.qty || 1) + qty, MAX_QTY);
+    else calcItems[side].push({ ...entry, qty });
+    renderCalcItems();
+    updateCalcTotals();
+}
+
+// Runs when you click an item in the picker
+function addItemToCalc(side, item) {
+    if (item.isLabel) {   // labels have no value: no quantity popup, one of each
+        if (!calcItems[side].some(i => i.name === item.name)) {
+            calcItems[side].push({ ...item, qty: 1 });
+            renderCalcItems();
+            updateCalcTotals();
+        }
+        closeItemPicker();
+        return;
+    }
+    closeItemPicker();
+    openQtyModal(side, item);
+}
+
+function openQtyModal(side, item) {
+    const input = document.getElementById('qtyInput');
+    if (!input) return;
+    qtyState = { side, item, set: getSetForItem(item), mode: 'single' };
+    input.value = 1;
+    renderQtyModal();
+    document.getElementById('qtyModal').classList.add('active');
+    if (!window.matchMedia('(pointer: coarse)').matches) { input.focus(); input.select(); }
+}
+
+function closeQtyModal(backToPicker = false) {
+    const modal = document.getElementById('qtyModal');
+    if (modal) modal.classList.remove('active');
+    const side = qtyState ? qtyState.side : null;
+    qtyState = null;
+    if (backToPicker && side) openItemPicker(side);
+}
+
+function renderQtyModal() {
+    if (!qtyState) return;
+    const { item, set, mode } = qtyState;
+    const qty = clampQty(document.getElementById('qtyInput').value);
+    const asSet = mode === 'set' && !!set;
+
+    const label = asSet ? set.name : item.name;
+    const valueText = asSet ? set.parts.map(p => p.value).join(' + ') : item.value;
+    const unitTokens = asSet ? getEntryTokenValue({ isSet: true, parts: set.parts }) : getTokenValue(item);
+
+    const art = document.getElementById('qtyArt');
+    art.innerHTML = '';
+    if (asSet) {
+        art.appendChild(buildSetStack(set.parts));
+    } else {
+        const img = document.createElement('img');
+        img.src = item.image || '';
+        img.alt = item.name;
+        art.appendChild(img);
+    }
+    document.getElementById('qtyName').textContent = label;
+    document.getElementById('qtyValue').textContent = valueText + (unitTokens ? ` · 🪙${formatTokenValue(unitTokens)}` : '');
+    document.getElementById('qtyTotal').textContent = unitTokens ? `Total: 🪙 ${formatValue(unitTokens * qty)}` : '';
+
+    // "Add Kawaii Frame" or "Add Kawaii Set" (only shown for pieces that belong to a set)
+    const opts = document.getElementById('qtyOptions');
+    opts.innerHTML = '';
+    if (set) {
+        opts.style.display = 'flex';
+        [['single', `Add ${item.name}`], ['set', `Add ${set.name}`]].forEach(([m, text]) => {
+            const b = document.createElement('button');
+            b.type = 'button';
+            b.className = 'qty-option' + (mode === m ? ' active' : '');
+            b.setAttribute('aria-pressed', String(mode === m));
+            b.textContent = text;
+            b.addEventListener('click', () => { qtyState.mode = m; renderQtyModal(); });
+            opts.appendChild(b);
+        });
+    } else {
+        opts.style.display = 'none';
+    }
+    document.getElementById('qtyConfirm').textContent = `Add ${qty > 1 ? qty + '× ' : ''}${label}`;
+}
+
+function confirmQty() {
+    if (!qtyState) return;
+    const { side, item, set, mode } = qtyState;
+    const qty = clampQty(document.getElementById('qtyInput').value);
+    if (mode === 'set' && set) {
+        addEntryToCalc(side, {
+            isSet: true, name: set.name, tier: set.tier, parts: set.parts,
+            image: set.parts[0].image,
+            value: set.parts.map(p => p.value).join(' + '),
+            numericValue: set.parts.reduce((sum, p) => sum + p.numericValue, 0)
+        }, qty);
+    } else {
+        addEntryToCalc(side, {
+            name: item.name, value: item.value, numericValue: item.numericValue,
+            image: item.image, tier: item.tier
+        }, qty);
+    }
+    closeQtyModal();
+}
+
+document.addEventListener('DOMContentLoaded', function () {
+    const input = document.getElementById('qtyInput');
+    if (!input) return;   // not the calculator page
+    const step = d => { input.value = clampQty(clampQty(input.value) + d); renderQtyModal(); };
+    document.getElementById('qtyMinus').addEventListener('click', () => step(-1));
+    document.getElementById('qtyPlus').addEventListener('click', () => step(1));
+    input.addEventListener('input', renderQtyModal);
+    input.addEventListener('blur', () => { input.value = clampQty(input.value); renderQtyModal(); });
+    input.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); confirmQty(); } });
+    document.getElementById('qtyConfirm').addEventListener('click', confirmQty);
+    document.getElementById('qtyBack').addEventListener('click', () => closeQtyModal(true));
+    document.getElementById('qtyClose').addEventListener('click', () => closeQtyModal());
+    const modal = document.getElementById('qtyModal');
+    modal.addEventListener('click', e => { if (e.target === modal) closeQtyModal(); });
+});
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeQtyModal(); });
 
 function renderCalcItems() {
     ['your', 'their'].forEach(side => {
@@ -1741,10 +1897,14 @@ function renderCalcItems() {
                 div.className = 'calc-grid-item';
                 div.onclick = () => removeItemFromCalc(side, index);
 
-                const img = document.createElement('img');
-                img.src = item.image || '';
-                img.alt = item.name;
-                div.appendChild(img);
+                if (item.isSet) {
+                    div.appendChild(buildSetStack(item.parts));
+                } else {
+                    const img = document.createElement('img');
+                    img.src = item.image || '';
+                    img.alt = item.name;
+                    div.appendChild(img);
+                }
 
                 const tooltip = document.createElement('div');
                 tooltip.className = 'item-tooltip';
@@ -1776,7 +1936,7 @@ function updateCalcTotals() {
 
     let yourTokenTotal = 0;
     calcItems.your.forEach(item => {
-        const tokenVal = getTokenValue(item);
+        const tokenVal = getEntryTokenValue(item);
         if (tokenVal) yourTokenTotal += tokenVal * (item.qty || 1);
     });
     const yourTokensInput = parseInt(document.getElementById('calcYourTokens')?.value || 0);
@@ -1784,7 +1944,7 @@ function updateCalcTotals() {
 
     let theirTokenTotal = 0;
     calcItems.their.forEach(item => {
-        const tokenVal = getTokenValue(item);
+        const tokenVal = getEntryTokenValue(item);
         if (tokenVal) theirTokenTotal += tokenVal * (item.qty || 1);
     });
     const theirTokensInput = parseInt(document.getElementById('calcTheirTokens')?.value || 0);
