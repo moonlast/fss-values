@@ -115,7 +115,7 @@ const ITEMS = [
         origin: "Robux Pack", tier: "high", isDual: true,
         items: [
             { name: "MATSbxb Card", value: "340K", image: "/images/matscardfix.png", numericValue: 340000 },
-            { name: "MATSbxb Frame", value: "105K", image: "https://tr.rbxcdn.com/180DAY-b860f0eb2d9ef0633796818c6c87d27b/420/420/Image/Png/noFilter", numericValue: 105000 }
+            { name: "MATSbxb Frame", value: "115K", image: "https://tr.rbxcdn.com/180DAY-b860f0eb2d9ef0633796818c6c87d27b/420/420/Image/Png/noFilter", numericValue: 115000 }
         ]
     },
     {
@@ -126,14 +126,6 @@ const ITEMS = [
         image: "/images/sakuraspirit.png",
         numericValue: 335000
     },
-    {
-        name: "Sunbathing",
-        value: "295K", range: "[N/A]", stability: "Doing Well", demand: 5,
-        rarityScore: 7, rarity: "Limited", new: true,
-        origin: "Robux Pack", tier: "high",
-        image: "/images/sunbathing.png",
-        numericValue: 295000
-    },
     { 
         name: "EzraArcanum Developer Set", 
         stability: "Doing Well", demand: 4, rarityScore: 7, 
@@ -141,17 +133,33 @@ const ITEMS = [
         tier: "high", isDual: true, new: true,
         items: [
             { name: "EzraArcanum Card", value: "295K", image: "/images/ezracard.png", numericValue: 295000 },
-            { name: "EzraArcanum Frame", value: "110K", image: "https://tr.rbxcdn.com/180DAY-dad68af46443efec664427e770fb9192/420/420/Image/Png/noFilter", numericValue: 110000 }
+            { name: "EzraArcanum Frame", value: "115K", image: "https://tr.rbxcdn.com/180DAY-dad68af46443efec664427e770fb9192/420/420/Image/Png/noFilter", numericValue: 115000 }
         ] 
+    },
+    {
+        name: "Sunbathing",
+        value: "250K", range: "[N/A]", stability: "Unstable", demand: 5,
+        rarityScore: 7, rarity: "Limited", new: true,
+        origin: "Robux Pack", tier: "high",
+        image: "/images/sunbathing.png",
+        numericValue: 250000
     },
     {
         name: "Party Time",
         customId: "99571085238770",
-        value: "242.5K", range: "[N/A]", stability: "Unstable", demand: 5,
+        value: "240K", range: "[N/A]", stability: "Unstable", demand: 4,
         rarityScore: 6, rarity: "Legendary",
         origin: "Limited Quantity Code", tier: "high",
         image: "https://tr.rbxcdn.com/180DAY-7114b0ad6050b37eeecefe238138b4f0/420/420/Image/Webp/noFilter",
-        numericValue: 242500
+        numericValue: 240000
+    },
+    {
+        name: "Orange Dance",
+        value: "235K", range: "[N/A]", stability: "Doing Well", demand: 7,
+        rarityScore: 5, rarity: "Limited",
+        origin: "Robux Pack", tier: "high",
+        image: "/images/orange.png",
+        numericValue: 235000
     },
     {
         name: "Pumpkin Wristband",
@@ -162,20 +170,12 @@ const ITEMS = [
         numericValue: 235000
     },
     {
-        name: "Orange Dance",
-        value: "230K", range: "[N/A]", stability: "Doing Well", demand: 6,
-        rarityScore: 5, rarity: "Limited",
-        origin: "Robux Pack", tier: "high",
-        image: "/images/orange.png",
-        numericValue: 230000
-    },
-    {
         name: "Ghosdeeri",
-        value: "225K", range: "[N/A]", stability: "Stable", demand: 4,
+        value: "230K", range: "[N/A]", stability: "Stable", demand: 4,
         rarityScore: 6, rarity: "Exotic",
         origin: "Mystic Pack", tier: "high",
         image: "https://tr.rbxcdn.com/180DAY-82ce43f5ffad45ef29697754aa98d5f3/420/420/Hat/Webp/noFilter",
-        numericValue: 225000
+        numericValue: 230000
     },
     {
         name: "WC26 Backwards Celebration",
@@ -195,19 +195,19 @@ const ITEMS = [
     },
     {
         name: "Penguin Dance",
-        value: "185K", range: "[N/A]", stability: "Doing Well", demand: 6,
+        value: "187.5K", range: "[N/A]", stability: "Doing Well", demand: 6,
         rarityScore: 5, rarity: "Limited",
         origin: "Robux Pack", tier: "high",
         image: "https://tr.rbxcdn.com/180DAY-3d1dec4970d91a70f714bad890137e41/420/420/Image/Webp/noFilter",
-        numericValue: 185000
+        numericValue: 187500
     },
     {
         name: "Float",
-        value: "170K", range: "[N/A]", stability: "Doing Well", demand: 5,
+        value: "172.5K", range: "[N/A]", stability: "Doing Well", demand: 5,
         rarityScore: 5, rarity: "Limited",
         origin: "Robux Pack", tier: "high",
         image: "https://tr.rbxcdn.com/180DAY-54d520be01198073c66893158ca6c3a0/420/420/Image/Webp/noFilter",
-        numericValue: 170000
+        numericValue: 172500
     },
     {
         name: "WC26 Trophy Celebration",
@@ -261,43 +261,43 @@ const ITEMS = [
     // ===== COLLECTOR TIER =====
     {
         name: "WC26 Golden Cape",
-        value: "95K", range: "[N/A]", stability: "Doing Well", demand: 5,
+        value: "97.5K", range: "[N/A]", stability: "Doing Well", demand: 5,
         rarityScore: 6, rarity: "Epic", 
         origin: "Robux Pack", tier: "collector",
         image: "/images/CollectorItem1.png",
-        numericValue: 95000
+        numericValue: 97500
     },
     {
         name: "WC26 USMEXCAN Card",
-        value: "85K", range: "[N/A]", stability: "Doing Well", demand: 4,
+        value: "87.5K", range: "[N/A]", stability: "Doing Well", demand: 4,
         rarityScore: 7, rarity: "Legendary",
         origin: "Robux Pack", tier: "collector",
         image: "/images/CollectorItem2.png",
-        numericValue: 85000
+        numericValue: 87500
     },
     {
         name: "WC26 Germany Megaphone",
-        value: "80K", range: "[N/A]", stability: "Stable", demand: 4,
+        value: "82.5K", range: "[N/A]", stability: "Stable", demand: 4,
         rarityScore: 5, rarity: "Epic",
         origin: "Collector Item", tier: "collector",
         image: "/images/CollectorItem3.png",
-        numericValue: 80000
+        numericValue: 82500
     },
     {
         name: "WC26 Tri Nation Goalie Gloves",
-        value: "80K", range: "[N/A]", stability: "Stable", demand: 4,
+        value: "82.5K", range: "[N/A]", stability: "Stable", demand: 4,
         rarityScore: 5, rarity: "Epic",
         origin: "Collector Item", tier: "collector",
         image: "/images/CollectorItem4.png",
-        numericValue: 80000
+        numericValue: 82500
     },
     {
         name: "WC26 Amplify Card",
-        value: "75K", range: "[N/A]", stability: "Doing Well", demand: 4,
+        value: "77.5K", range: "[N/A]", stability: "Doing Well", demand: 4,
         rarityScore: 6, rarity: "Legendary",
         origin: "Robux Pack", tier: "collector",
         image: "/images/CollectorItem5.png",
-        numericValue: 75000
+        numericValue: 77500
     },
     {
         name: "WC26 Gold Crossbody Bag",
@@ -317,19 +317,11 @@ const ITEMS = [
     },
     {
         name: "WC26 Argentina Shoes",
-        value: "45K", range: "[N/A]", stability: "Stable", demand: 4,
+        value: "50K", range: "[N/A]", stability: "Stable", demand: 4,
         rarityScore: 5, rarity: "Legendary",
         origin: "Robux Pack", tier: "collector",
         image: "/images/CollectorItem10.png",
-        numericValue: 45000
-    },
-    {
-        name: "WC26 USA Cowboy Hat",
-        value: "40K", range: "[N/A]", stability: "Stable", demand: 3,
-        rarityScore: 5, rarity: "Epic",
-        origin: "Robux Pack", tier: "collector",
-        image: "/images/CollectorItem8.png",
-        numericValue: 40000
+        numericValue: 50000
     },
     {
         name: "WC26 Korea Republic Shoes",
@@ -364,11 +356,11 @@ const ITEMS = [
         numericValue: 40000
     },
     {
-        name: "WC26 Canada Shoes",
-        value: "37.5K", range: "[N/A]", stability: "Stable", demand: 4,
+        name: "WC26 USA Cowboy Hat",
+        value: "37.5K", range: "[N/A]", stability: "Stable", demand: 3,
         rarityScore: 5, rarity: "Epic",
         origin: "Robux Pack", tier: "collector",
-        image: "/images/CollectorItem12.png",
+        image: "/images/CollectorItem8.png",
         numericValue: 37500
     },
     {
@@ -377,14 +369,6 @@ const ITEMS = [
         rarityScore: 5, rarity: "Epic",
         origin: "Robux Pack", tier: "collector",
         image: "/images/CollectorItem14.png",
-        numericValue: 35000
-    },
-    {
-        name: "WC26 USA Headband",
-        value: "35K", range: "[N/A]", stability: "Stable", demand: 3,
-        rarityScore: 5, rarity: "Epic",
-        origin: "Robux Pack", tier: "collector",
-        image: "/images/CollectorItem15.png",
         numericValue: 35000
     },
     {
@@ -420,12 +404,36 @@ const ITEMS = [
         numericValue: 35000
     },
     {
+        name: "WC26 Canada Shoes",
+        value: "32.5K", range: "[N/A]", stability: "Stable", demand: 4,
+        rarityScore: 5, rarity: "Epic",
+        origin: "Robux Pack", tier: "collector",
+        image: "/images/CollectorItem12.png",
+        numericValue: 32500
+    },
+    {
         name: "🇪🇸 Soccer Shoes",
         value: "32.5K", range: "[N/A]", stability: "Stable", demand: 4,
         rarityScore: 5, rarity: "Legendary",
         origin: "Robux Pack", tier: "collector",
         image: "/images/CollectorItem13.png",
         numericValue: 32500
+    },
+    {
+        name: "WC26 USA Headband",
+        value: "27.5K", range: "[N/A]", stability: "Stable", demand: 3,
+        rarityScore: 5, rarity: "Epic",
+        origin: "Robux Pack", tier: "collector",
+        image: "/images/CollectorItem15.png",
+        numericValue: 27500
+    },
+    {
+        name: "WC26 Estrella Del Sur Halo",
+        value: "27.5K", range: "[N/A]", stability: "Stable", demand: 3,
+        rarityScore: 5, rarity: "Epic",
+        origin: "Robux Pack", tier: "collector",
+        image: "/images/estrella.png",
+        numericValue: 27500
     },
     {
         name: "WC26 Argentina Gloves",
@@ -442,6 +450,14 @@ const ITEMS = [
         origin: "Robux Pack", tier: "collector",
         image: "/images/CollectorItem24.png",
         numericValue: 25000
+    },
+    {
+        name: "WC26 Meteor Crown",
+        value: "22.5K", range: "[N/A]", stability: "Stable", demand: 3,
+        rarityScore: 5, rarity: "Epic",
+        origin: "Robux Pack", tier: "collector",
+        image: "/images/meteorcrown.png",
+        numericValue: 22500
     },
     {
         name: "🇫🇷 Goalie Gloves",
@@ -843,6 +859,16 @@ const ITEMS = [
             { name: "Biohazard Frame", value: "10.5K", image: "https://tr.rbxcdn.com/180DAY-09b2307f7cf33dc4e0e59b23b5a4ea3c/420/420/Image/Webp/noFilter", numericValue: 10500 }
         ]
     },
+    { 
+        name: "Thanksgiving Set", 
+        stability: "Fluctuating", demand: 3, rarityScore: 3, 
+        rarity: "Rare", origin: "Robux Item", 
+        tier: "low", isDual: true, new: true,
+        items: [
+            { name: "Thanksgiving Card", value: "12.5K", image: "/images/thanksgivingcard.png", numericValue: 12500 },
+            { name: "Thanksgiving Frame", value: "12.5K", image: "https://tr.rbxcdn.com/180DAY-843c637b2614ca4638bb377d812f51c6/420/420/Image/Webp/noFilter", numericValue: 12500 }
+        ] 
+    },
     {
         name: "Prestige Wristband",
         value: "12.5K", range: "[N/A]", stability: "Stable", demand: 3,
@@ -1049,7 +1075,7 @@ function getTokenMultiplier(numericValue) {
 
 const TOKEN_ICON = "https://tr.rbxcdn.com/180DAY-856c7b5695f735c2580bd299923d1a42/420/420/Image/Png/noFilter";
 const TOKEN_EMOJI = "🪙";
-const LAST_UPDATED = "Dec 2, 2026";
+const LAST_UPDATED = "Dec 3, 2026";
 
 const CUSTOM_TOKEN_VALUES = {
     "Kawaii Card": 178750,
@@ -1107,16 +1133,6 @@ function getRarityClass(rarityString) {
 const SECRET_ITEMS = [
     // { name: "Helicopter Flip ☠️", value: "50M", range: "[N/A]", stability: "Rising", fire: true, new: true, demand: 999, rarityScore: 10, rarity: "Limited", origin: "idk", tier: "secret", image: "/images/helicopterflip.png", numericValue: 50000000 },
     // { name: "FCWC Shoes RGB", value: "50M", range: "[N/A]", stability: "Rising", new: true, fire: true,demand: 10, rarityScore: 10, rarity: "Limited", origin: "Aura", tier: "secret", image: "/images/FCWCShoesRGBIcon.png", numericValue: 50000000}, 
-    { 
-        name: "Thanksgiving Set", 
-        stability: "-", demand: 0, rarityScore: 0, 
-        rarity: "Limited", origin: "Robux Item", 
-        tier: "secret", isDual: true, new: true,
-        items: [
-            { name: "Thanksgiving Card", value: "-", image: "/images/thanksgivingcard.png", numericValue: 0 },
-            { name: "Thanksgiving Frame", value: "-", image: "https://tr.rbxcdn.com/180DAY-843c637b2614ca4638bb377d812f51c6/420/420/Image/Webp/noFilter", numericValue: 0 }
-        ] 
-    },
     { 
         name: "Prestige Ball Skin", 
         value: "O/C", range: "[N/A]", stability: "Overpaid", 
