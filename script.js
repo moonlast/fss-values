@@ -231,7 +231,7 @@ const ITEMS = [
         value: "152.5K", range: "[N/A]", stability: "Stable", demand: 5,
         rarityScore: 5, rarity: "Limited",
         origin: "Robux Pack", tier: "high",
-        image: "https://tr.rbxcdn.com/180DAY-83183faeca6714bcd6130fa695a78d31/420/420/Image/Webp/noFilter",
+        image: "/images/PenguinSlide.png",
         numericValue: 152500
     },
     {
@@ -580,6 +580,15 @@ const ITEMS = [
         origin: "Robux Battlepass Reward", tier: "mid",
         image: "https://tr.rbxcdn.com/180DAY-bd82cd6716f30918d1b60f54cfab4a57/420/420/Image/Png/noFilter",
         numericValue: 52500
+    },
+    {
+        name: "Penguin Tackle",
+        value: "50K", range: "[N/A]", stability: "Fluctuating", demand: 3,
+        new: true,
+        rarityScore: 4, rarity: "Limited",
+        origin: "Robux Item", tier: "mid",
+        image: "/images/PenguinTackle.png",
+        numericValue: 50000
     },
     {
         name: "The Panther",
