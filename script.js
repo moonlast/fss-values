@@ -772,16 +772,6 @@ const ITEMS = [
         image: "https://tr.rbxcdn.com/180DAY-ce219eff72405cee76c3947bfeeb1296/420/420/Image/Webp/noFilter",
         numericValue: 20000
     },
-    { 
-        name: "Turkey Egg Ball", 
-        value: "20K", range: "[N/A]", stability: "Fluctuating", 
-        new: true, 
-        demand: 3, rarityScore: 5, 
-        rarity: "Limited", origin: "Gold Pack", 
-        tier: "low", 
-        image: "/images/turkeyegg.png", 
-        numericValue: 20000
-    }, 
     {
         name: "Sunset Palms Soccer Shoes",
         value: "20K", range: "[N/A]", stability: "Stable", demand: 2,
@@ -822,6 +812,16 @@ const ITEMS = [
         origin: "Robux Item", tier: "low",
         image: "/images/unfinished.png",
         numericValue: 17500
+    }, 
+    { 
+        name: "Turkey Egg Ball", 
+        value: "15K", range: "[N/A]", stability: "Fluctuating", 
+        new: true, 
+        demand: 3, rarityScore: 5, 
+        rarity: "Limited", origin: "Gold Pack", 
+        tier: "low", 
+        image: "/images/turkeyegg.png", 
+        numericValue: 15000
     }, 
     {
         name: "Silver Champion Band [B]",
