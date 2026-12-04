@@ -110,13 +110,13 @@ const ITEMS = [
     },
     {
         name: "MATSbxb Developer Set",
-        notice: "This item is likely to return to the game and be obtainable again",
-        stability: "Overpaid", demand: 6,
+        notice: "This item has been made obtainable again",
+        stability: "Unstable", demand: 4,
         rarityScore: 6, rarity: "Limited",
         origin: "Robux Pack", tier: "high", isDual: true,
         items: [
-            { name: "MATSbxb Card", value: "340K", image: "/images/matscardfix.png", numericValue: 340000 },
-            { name: "MATSbxb Frame", value: "115K", image: "https://tr.rbxcdn.com/180DAY-b860f0eb2d9ef0633796818c6c87d27b/420/420/Image/Png/noFilter", numericValue: 115000 }
+            { name: "MATSbxb Card", value: "300K", image: "/images/matscardfix.png", numericValue: 300000 },
+            { name: "MATSbxb Frame", value: "95K", image: "https://tr.rbxcdn.com/180DAY-b860f0eb2d9ef0633796818c6c87d27b/420/420/Image/Png/noFilter", numericValue: 95000 }
         ]
     },
     {
@@ -1307,7 +1307,7 @@ function createCard(item) {
     if (item.notice) {
         const notice = document.createElement('div');
         notice.className = 'card-notice';
-        notice.textContent = '⏳ ' + item.notice;
+        notice.textContent = item.notice;
         card.appendChild(notice);
     }
 
