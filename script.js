@@ -110,6 +110,7 @@ const ITEMS = [
     },
     {
         name: "MATSbxb Developer Set",
+        notice: "This item is likely to return to the game and be obtainable again",
         stability: "Overpaid", demand: 6,
         rarityScore: 6, rarity: "Limited",
         origin: "Robux Pack", tier: "high", isDual: true,
