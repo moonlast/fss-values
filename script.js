@@ -122,7 +122,7 @@ const ITEMS = [
         rarity: "Limited", origin: "Gold Pack & Free Pack", 
         tier: "high", isDual: true, new: true,
         items: [
-            { name: "EzraArcanum Card", value: "295K", image: "/images/ezracard.png", numericValue: 295000 },
+            { name: "EzraArcanum Card", value: "315K", image: "/images/ezracard.png", numericValue: 315000 },
             { name: "EzraArcanum Frame", value: "115K", image: "https://tr.rbxcdn.com/180DAY-dad68af46443efec664427e770fb9192/420/420/Image/Png/noFilter", numericValue: 115000 }
         ] 
     },
@@ -198,7 +198,7 @@ const ITEMS = [
         rarityScore: 4, rarity: "Limited",
         origin: "Robux Pack", tier: "high", isDual: true,
         items: [
-            { name: "MATSbxb Card", value: "175K", image: "/images/matscardfix.png", numericValue: 185000 },
+            { name: "MATSbxb Card", value: "180K", image: "/images/matscardfix.png", numericValue: 180000 },
             { name: "MATSbxb Frame", value: "55K", image: "https://tr.rbxcdn.com/180DAY-b860f0eb2d9ef0633796818c6c87d27b/420/420/Image/Png/noFilter", numericValue: 55000 }
         ]
     },
@@ -1074,7 +1074,8 @@ const ITEMS = [
 // =============================================================
 function getTokenMultiplier(numericValue) {
     if (numericValue >= 849000) return 7.5;
-    if (numericValue >= 180000) return 6.5;
+    if (numericValue >= 185000) return 6.5;
+    if (numericValue >= 165000) return 5.75;
     if (numericValue >= 130000) return 5;
     if (numericValue >= 100001) return 4.35;
     if (numericValue >= 64999) return 3.25;
