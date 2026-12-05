@@ -109,17 +109,6 @@ const ITEMS = [
         numericValue: 375000
     },
     {
-        name: "MATSbxb Developer Set",
-        notice: "This item has been made obtainable again",
-        stability: "Underpaid", demand: 3,
-        rarityScore: 4, rarity: "Limited",
-        origin: "Robux Pack", tier: "high", isDual: true,
-        items: [
-            { name: "MATSbxb Card", value: "225K", image: "/images/matscardfix.png", numericValue: 225000 },
-            { name: "MATSbxb Frame", value: "80K", image: "https://tr.rbxcdn.com/180DAY-b860f0eb2d9ef0633796818c6c87d27b/420/420/Image/Png/noFilter", numericValue: 80000 }
-        ]
-    },
-    {
         name: "Sakura Spirit",
         value: "335K", range: "[N/A]", stability: "Doing Well", demand: 5,
         rarityScore: 8, rarity: "Limited",
@@ -177,6 +166,17 @@ const ITEMS = [
         origin: "Mystic Pack", tier: "high",
         image: "https://tr.rbxcdn.com/180DAY-82ce43f5ffad45ef29697754aa98d5f3/420/420/Hat/Webp/noFilter",
         numericValue: 230000
+    },
+    {
+        name: "MATSbxb Developer Set",
+        notice: "This item has been made obtainable again",
+        stability: "Underpaid", demand: 3,
+        rarityScore: 4, rarity: "Limited",
+        origin: "Robux Pack", tier: "high", isDual: true,
+        items: [
+            { name: "MATSbxb Card", value: "225K", image: "/images/matscardfix.png", numericValue: 225000 },
+            { name: "MATSbxb Frame", value: "80K", image: "https://tr.rbxcdn.com/180DAY-b860f0eb2d9ef0633796818c6c87d27b/420/420/Image/Png/noFilter", numericValue: 80000 }
+        ]
     },
     {
         name: "WC26 Backwards Celebration",
