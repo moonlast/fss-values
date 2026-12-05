@@ -582,15 +582,6 @@ const ITEMS = [
         numericValue: 52500
     },
     {
-        name: "Penguin Tackle",
-        value: "25K", range: "[N/A]", stability: "Fluctuating", demand: 3,
-        new: true,
-        rarityScore: 2, rarity: "Limited",
-        origin: "Robux Item", tier: "mid",
-        image: "/images/PenguinTackle.png",
-        numericValue: 25000
-    },
-    {
         name: "The Panther",
         value: "47.5K", range: "[N/A]", stability: "Doing Well", demand: 5,
         rarityScore: 3, rarity: "Legendary",
@@ -749,6 +740,15 @@ const ITEMS = [
         origin: "1.0 SLS Clans Reward", tier: "low",
         image: "/images/goldl.png",
         numericValue: 27500
+    },
+    {
+        name: "Penguin Tackle",
+        value: "25K", range: "[N/A]", stability: "Fluctuating", demand: 3,
+        new: true,
+        rarityScore: 2, rarity: "Limited",
+        origin: "Robux Item", tier: "low",
+        image: "/images/PenguinTackle.png",
+        numericValue: 25000
     },
     {
         name: "Gold Champion Band [R]",
