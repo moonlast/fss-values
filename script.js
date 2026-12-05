@@ -94,11 +94,11 @@ const ITEMS = [
     // ===== HIGH TIER =====
     {
         name: "SL Glory",
-        value: "400K", range: "[N/A]", stability: "Stable", demand: 4,
-        rarityScore: 8, rarity: "Rare",
+        value: "500K", range: "[N/A]", stability: "Overpaid", demand: 4,
+        rarityScore: 9, rarity: "Rare",
         origin: "Art Contest Gift", tier: "high",
         image: "https://tr.rbxcdn.com/180DAY-9d2f35449a8a56132185ff213e1ed513/420/420/Image/Webp/noFilter",
-        numericValue: 400000
+        numericValue: 500000
     },
     {
         name: "El Skullcito",
@@ -110,11 +110,11 @@ const ITEMS = [
     },
     {
         name: "Sakura Spirit",
-        value: "335K", range: "[N/A]", stability: "Doing Well", demand: 5,
+        value: "350K", range: "[N/A]", stability: "Doing Well", demand: 5,
         rarityScore: 8, rarity: "Limited",
         origin: "Credit Shop", tier: "high",
         image: "/images/sakuraspirit.png",
-        numericValue: 335000
+        numericValue: 350000
     },
     { 
         name: "EzraArcanum Developer Set", 
@@ -153,7 +153,7 @@ const ITEMS = [
     },
     {
         name: "Pumpkin Wristband",
-        value: "235K", range: "[N/A]", stability: "Underpaid", demand: 3,
+        value: "235K", range: "[N/A]", stability: "Unstable", demand: 3,
         rarityScore: 7, rarity: "Limited",
         origin: "Limited Quantity Code", tier: "high",
         image: "/images/pumpkinband.png",
@@ -166,17 +166,6 @@ const ITEMS = [
         origin: "Mystic Pack", tier: "high",
         image: "https://tr.rbxcdn.com/180DAY-82ce43f5ffad45ef29697754aa98d5f3/420/420/Hat/Webp/noFilter",
         numericValue: 230000
-    },
-    {
-        name: "MATSbxb Developer Set",
-        notice: "This item has been made obtainable again",
-        stability: "Underpaid", demand: 3,
-        rarityScore: 4, rarity: "Limited",
-        origin: "Robux Pack", tier: "high", isDual: true,
-        items: [
-            { name: "MATSbxb Card", value: "225K", image: "/images/matscardfix.png", numericValue: 225000 },
-            { name: "MATSbxb Frame", value: "80K", image: "https://tr.rbxcdn.com/180DAY-b860f0eb2d9ef0633796818c6c87d27b/420/420/Image/Png/noFilter", numericValue: 80000 }
-        ]
     },
     {
         name: "WC26 Backwards Celebration",
@@ -201,6 +190,17 @@ const ITEMS = [
         origin: "Robux Pack", tier: "high",
         image: "https://tr.rbxcdn.com/180DAY-3d1dec4970d91a70f714bad890137e41/420/420/Image/Webp/noFilter",
         numericValue: 187500
+    },
+    {
+        name: "MATSbxb Developer Set",
+        notice: "This item has been made obtainable again",
+        stability: "Underpaid", demand: 3,
+        rarityScore: 4, rarity: "Limited",
+        origin: "Robux Pack", tier: "high", isDual: true,
+        items: [
+            { name: "MATSbxb Card", value: "175K", image: "/images/matscardfix.png", numericValue: 185000 },
+            { name: "MATSbxb Frame", value: "55K", image: "https://tr.rbxcdn.com/180DAY-b860f0eb2d9ef0633796818c6c87d27b/420/420/Image/Png/noFilter", numericValue: 55000 }
+        ]
     },
     {
         name: "Float",
@@ -545,16 +545,6 @@ const ITEMS = [
         ]
     },
     { 
-        name: "Roast Turkey Ball", 
-        value: "70K", range: "[N/A]", stability: "Fluctuating", 
-        new: true, 
-        demand: 3, rarityScore: 6, 
-        rarity: "Limited", origin: "Gold Pack", 
-        tier: "mid", 
-        image: "/images/roastturkey.png", 
-        numericValue: 70000
-    }, 
-    { 
         name: "Golden Gloves", 
         value: "65K", range: "[N/A]", stability: "Stable", 
         new: true, 
@@ -563,6 +553,16 @@ const ITEMS = [
         tier: "mid", 
         image: "/images/pgloves.png", 
         numericValue: 65000
+    }, 
+    { 
+        name: "Roast Turkey Ball", 
+        value: "60K", range: "[N/A]", stability: "Fluctuating", 
+        new: true, 
+        demand: 3, rarityScore: 6, 
+        rarity: "Limited", origin: "Gold Pack", 
+        tier: "mid", 
+        image: "/images/roastturkey.png", 
+        numericValue: 60000
     }, 
     {
         name: "Are You Lost?",
