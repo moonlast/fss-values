@@ -111,12 +111,12 @@ const ITEMS = [
     {
         name: "MATSbxb Developer Set",
         notice: "This item has been made obtainable again",
-        stability: "Unstable", demand: 4,
-        rarityScore: 6, rarity: "Limited",
+        stability: "Underpaid", demand: 3,
+        rarityScore: 4, rarity: "Limited",
         origin: "Robux Pack", tier: "high", isDual: true,
         items: [
-            { name: "MATSbxb Card", value: "300K", image: "/images/matscardfix.png", numericValue: 300000 },
-            { name: "MATSbxb Frame", value: "95K", image: "https://tr.rbxcdn.com/180DAY-b860f0eb2d9ef0633796818c6c87d27b/420/420/Image/Png/noFilter", numericValue: 95000 }
+            { name: "MATSbxb Card", value: "225K", image: "/images/matscardfix.png", numericValue: 225000 },
+            { name: "MATSbxb Frame", value: "80K", image: "https://tr.rbxcdn.com/180DAY-b860f0eb2d9ef0633796818c6c87d27b/420/420/Image/Png/noFilter", numericValue: 80000 }
         ]
     },
     {
@@ -583,12 +583,12 @@ const ITEMS = [
     },
     {
         name: "Penguin Tackle",
-        value: "50K", range: "[N/A]", stability: "Fluctuating", demand: 3,
+        value: "25K", range: "[N/A]", stability: "Fluctuating", demand: 3,
         new: true,
-        rarityScore: 4, rarity: "Limited",
+        rarityScore: 2, rarity: "Limited",
         origin: "Robux Item", tier: "mid",
         image: "/images/PenguinTackle.png",
-        numericValue: 50000
+        numericValue: 25000
     },
     {
         name: "The Panther",
