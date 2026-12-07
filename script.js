@@ -126,14 +126,6 @@ const ITEMS = [
             { name: "EzraArcanum Frame", value: "115K", image: "https://tr.rbxcdn.com/180DAY-dad68af46443efec664427e770fb9192/420/420/Image/Png/noFilter", numericValue: 115000 }
         ] 
     },
-    {
-        name: "Sunbathing",
-        value: "250K", range: "[N/A]", stability: "Unstable", demand: 5,
-        rarityScore: 7, rarity: "Limited", new: true,
-        origin: "Robux Pack", tier: "high",
-        image: "/images/sunbathing.png",
-        numericValue: 250000
-    },
     { 
         name: "Prestige Ball Skin", 
         value: "245K", range: "[N/A]", stability: "Stable", 
@@ -199,6 +191,14 @@ const ITEMS = [
         origin: "Robux Pack", tier: "high",
         image: "https://tr.rbxcdn.com/180DAY-3d1dec4970d91a70f714bad890137e41/420/420/Image/Webp/noFilter",
         numericValue: 187500
+    },
+    {
+        name: "Sunbathing",
+        value: "180K", range: "[N/A]", stability: "Underpaid", demand: 3,
+        rarityScore: 7, rarity: "Limited", new: true,
+        origin: "Robux Pack", tier: "high",
+        image: "/images/sunbathing.png",
+        numericValue: 180000
     },
     {
         name: "MATSbxb Developer Set",
