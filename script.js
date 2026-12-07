@@ -186,6 +186,7 @@ const ITEMS = [
     },
     {
         name: "Penguin Dance",
+        notice: "This item may be returning to the game, be careful if trading for it",
         value: "187.5K", range: "[N/A]", stability: "Doing Well", demand: 6,
         rarityScore: 5, rarity: "Limited",
         origin: "Robux Pack", tier: "high",
@@ -202,7 +203,6 @@ const ITEMS = [
     },
     {
         name: "MATSbxb Developer Set",
-        notice: "This item has been made obtainable again",
         stability: "Underpaid", demand: 3,
         rarityScore: 4, rarity: "Limited",
         origin: "Robux Pack", tier: "high", isDual: true,
@@ -237,6 +237,7 @@ const ITEMS = [
     },
     {
         name: "Penguin Slide",
+        notice: "This item may be returning to the game, be careful if trading for it",
         value: "152.5K", range: "[N/A]", stability: "Stable", demand: 5,
         rarityScore: 5, rarity: "Limited",
         origin: "Robux Pack", tier: "high",
