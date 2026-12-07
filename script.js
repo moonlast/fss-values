@@ -134,6 +134,15 @@ const ITEMS = [
         image: "/images/sunbathing.png",
         numericValue: 250000
     },
+    { 
+        name: "Prestige Ball Skin", 
+        value: "245K", range: "[N/A]", stability: "Stable", 
+        demand: 4, rarityScore: 7, 
+        rarity: "Limited", origin: "Gold Pack", 
+        tier: "high", 
+        image: "/images/pball.png", 
+        numericValue: 245000
+    }, 
     {
         name: "Party Time",
         customId: "99571085238770",
@@ -198,8 +207,8 @@ const ITEMS = [
         rarityScore: 4, rarity: "Limited",
         origin: "Robux Pack", tier: "high", isDual: true,
         items: [
-            { name: "MATSbxb Card", value: "180K", image: "/images/matscardfix.png", numericValue: 180000 },
-            { name: "MATSbxb Frame", value: "55K", image: "https://tr.rbxcdn.com/180DAY-b860f0eb2d9ef0633796818c6c87d27b/420/420/Image/Png/noFilter", numericValue: 55000 }
+            { name: "MATSbxb Card", value: "175K", image: "/images/matscardfix.png", numericValue: 175000 },
+            { name: "MATSbxb Frame", value: "47.5K", image: "https://tr.rbxcdn.com/180DAY-b860f0eb2d9ef0633796818c6c87d27b/420/420/Image/Png/noFilter", numericValue: 47500 }
         ]
     },
     {
@@ -554,16 +563,6 @@ const ITEMS = [
         image: "/images/pgloves.png", 
         numericValue: 65000
     }, 
-    { 
-        name: "Roast Turkey Ball", 
-        value: "60K", range: "[N/A]", stability: "Fluctuating", 
-        new: true, 
-        demand: 3, rarityScore: 6, 
-        rarity: "Limited", origin: "Gold Pack", 
-        tier: "mid", 
-        image: "/images/roastturkey.png", 
-        numericValue: 60000
-    }, 
     {
         name: "Are You Lost?",
         customId: "134959834418523",
@@ -581,6 +580,16 @@ const ITEMS = [
         image: "https://tr.rbxcdn.com/180DAY-bd82cd6716f30918d1b60f54cfab4a57/420/420/Image/Png/noFilter",
         numericValue: 52500
     },
+    { 
+        name: "Roast Turkey Ball", 
+        value: "50K", range: "[N/A]", stability: "Fluctuating", 
+        new: true, 
+        demand: 3, rarityScore: 6, 
+        rarity: "Limited", origin: "Gold Pack", 
+        tier: "mid", 
+        image: "/images/roastturkey.png", 
+        numericValue: 50000
+    }, 
     {
         name: "The Panther",
         value: "47.5K", range: "[N/A]", stability: "Doing Well", demand: 5,
@@ -598,6 +607,16 @@ const ITEMS = [
         numericValue: 45000
     },
     {
+        name: "Royal Fleur De Lis Set",
+        stability: "Stable", demand: 3,
+        rarityScore: 4, rarity: "Legendary",
+        origin: "OG Premium Card", tier: "mid", isDual: true,
+        items: [
+            { name: "Royal Card", value: "33.5K", image: "https://tr.rbxcdn.com/180DAY-2778c242d027070bf587227354109420/420/420/Image/Png/noFilter", numericValue: 33500 },
+            { name: "Royal Frame", value: "55K", image: "https://tr.rbxcdn.com/180DAY-6a8dc1bb1da6c3313dd0757a2df5559c/420/420/Image/Png/noFilter", numericValue: 55000 }
+        ]
+    },
+    {
         name: "Dragon Set",
         stability: "Stable", demand: 4,
         rarityScore: 4, rarity: "Exotic",
@@ -608,14 +627,13 @@ const ITEMS = [
         ]
     },
     {
-        name: "Royal Fleur De Lis Set",
-        stability: "Stable", demand: 3,
-        rarityScore: 4, rarity: "Legendary",
-        origin: "OG Premium Card", tier: "mid", isDual: true,
-        items: [
-            { name: "Royal Card", value: "33.5K", image: "https://tr.rbxcdn.com/180DAY-2778c242d027070bf587227354109420/420/420/Image/Png/noFilter", numericValue: 33500 },
-            { name: "Royal Frame", value: "55K", image: "https://tr.rbxcdn.com/180DAY-6a8dc1bb1da6c3313dd0757a2df5559c/420/420/Image/Png/noFilter", numericValue: 55000 }
-        ]
+        name: "Penguin Tackle",
+        value: "38.5K", range: "[N/A]", stability: "Doing Well", demand: 4,
+        new: true,
+        rarityScore: 2, rarity: "Limited",
+        origin: "Robux Item", tier: "mid",
+        image: "/images/PenguinTackle.png",
+        numericValue: 38500
     },
     {
         name: "Grinch Shoes",
@@ -740,15 +758,6 @@ const ITEMS = [
         origin: "1.0 SLS Clans Reward", tier: "low",
         image: "/images/goldl.png",
         numericValue: 27500
-    },
-    {
-        name: "Penguin Tackle",
-        value: "25K", range: "[N/A]", stability: "Fluctuating", demand: 3,
-        new: true,
-        rarityScore: 2, rarity: "Limited",
-        origin: "Robux Item", tier: "low",
-        image: "/images/PenguinTackle.png",
-        numericValue: 25000
     },
     {
         name: "Gold Champion Band [R]",
@@ -1144,16 +1153,6 @@ function getRarityClass(rarityString) {
 const SECRET_ITEMS = [
     // { name: "Helicopter Flip ☠️", value: "50M", range: "[N/A]", stability: "Rising", fire: true, new: true, demand: 999, rarityScore: 10, rarity: "Limited", origin: "idk", tier: "secret", image: "/images/helicopterflip.png", numericValue: 50000000 },
     // { name: "FCWC Shoes RGB", value: "50M", range: "[N/A]", stability: "Rising", new: true, fire: true,demand: 10, rarityScore: 10, rarity: "Limited", origin: "Aura", tier: "secret", image: "/images/FCWCShoesRGBIcon.png", numericValue: 50000000}, 
-    { 
-        name: "Prestige Ball Skin", 
-        value: "O/C", range: "[N/A]", stability: "Overpaid", 
-        new: true, 
-        demand: 4, rarityScore: 9, 
-        rarity: "Limited", origin: "Gold Pack", 
-        tier: "secret", 
-        image: "/images/pball.png", 
-        numericValue: 0
-    }, 
     { name: "WC26 Ball Frame", value: "O/C", range: "[N/A]", stability: "Overpaid", demand: 3, rarityScore: 10, rarity: "Common", origin: "Developer Gift", tier: "secret", image: "https://tr.rbxcdn.com/180DAY-c98d4370f6f8a5181b98e69d98d57aca/420/420/Image/Webp/noFilter", numericValue: 0 },
     { name: "Shinigami Mantle", value: "O/C", range: "[N/A]", stability: "Overpaid", new: true, demand: 5, rarityScore: 10, rarity: "Limited", origin: "Battlepass Leaderboard", tier: "secret", image: "/images/shinigami.png", numericValue: 0 },
     { name: "Shogun Halo", value: "O/C", range: "[N/A]", stability: "Overpaid", new: true, demand: 5, rarityScore: 10, rarity: "Limited", origin: "Battlepass Leaderboard", tier: "secret", image: "/images/shogun.png", numericValue: 0 },
