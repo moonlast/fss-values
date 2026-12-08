@@ -74,7 +74,6 @@ const ITEMS = [
         name: "Spooky Anthem", 
         customId: "88819978103762",
         value: "875K", range: "[N/A]", stability: "Doing Well", 
-        new: true, 
         demand: 5, rarityScore: 9, 
         rarity: "Limited", origin: "Limited Quantity Code", 
         tier: "tier4", 
@@ -120,29 +119,11 @@ const ITEMS = [
         name: "EzraArcanum Developer Set", 
         stability: "Doing Well", demand: 4, rarityScore: 7, 
         rarity: "Limited", origin: "Gold Pack & Free Pack", 
-        tier: "high", isDual: true, new: true,
+        tier: "high", isDual: true,
         items: [
             { name: "EzraArcanum Card", value: "315K", image: "/images/ezracard.png", numericValue: 315000 },
             { name: "EzraArcanum Frame", value: "115K", image: "https://tr.rbxcdn.com/180DAY-dad68af46443efec664427e770fb9192/420/420/Image/Png/noFilter", numericValue: 115000 }
         ] 
-    },
-    { 
-        name: "Prestige Ball Skin", 
-        value: "245K", range: "[N/A]", stability: "Stable", 
-        demand: 4, rarityScore: 7, 
-        rarity: "Limited", origin: "Gold Pack", 
-        tier: "high", 
-        image: "/images/pball.png", 
-        numericValue: 245000
-    }, 
-    {
-        name: "Party Time",
-        customId: "99571085238770",
-        value: "240K", range: "[N/A]", stability: "Unstable", demand: 4,
-        rarityScore: 6, rarity: "Legendary",
-        origin: "Limited Quantity Code", tier: "high",
-        image: "https://tr.rbxcdn.com/180DAY-7114b0ad6050b37eeecefe238138b4f0/420/420/Image/Webp/noFilter",
-        numericValue: 240000
     },
     {
         name: "Orange Dance",
@@ -152,9 +133,18 @@ const ITEMS = [
         image: "/images/orange.png",
         numericValue: 235000
     },
+    { 
+        name: "Prestige Ball Skin", 
+        value: "235K", range: "[N/A]", stability: "Stable", 
+        demand: 3, rarityScore: 7, 
+        rarity: "Limited", origin: "Gold Pack", 
+        tier: "high", 
+        image: "/images/pball.png", 
+        numericValue: 235000
+    }, 
     {
         name: "Pumpkin Wristband",
-        value: "235K", range: "[N/A]", stability: "Unstable", demand: 3,
+        value: "235K", range: "[N/A]", stability: "Stable", demand: 3,
         rarityScore: 7, rarity: "Limited",
         origin: "Limited Quantity Code", tier: "high",
         image: "/images/pumpkinband.png",
@@ -162,10 +152,19 @@ const ITEMS = [
     },
     {
         name: "Ghosdeeri",
-        value: "230K", range: "[N/A]", stability: "Stable", demand: 4,
+        value: "235K", range: "[N/A]", stability: "Stable", demand: 4,
         rarityScore: 6, rarity: "Exotic",
         origin: "Mystic Pack", tier: "high",
         image: "https://tr.rbxcdn.com/180DAY-82ce43f5ffad45ef29697754aa98d5f3/420/420/Hat/Webp/noFilter",
+        numericValue: 235000
+    },
+    {
+        name: "Party Time",
+        customId: "99571085238770",
+        value: "230K", range: "[N/A]", stability: "Unstable", demand: 3,
+        rarityScore: 6, rarity: "Legendary",
+        origin: "Limited Quantity Code", tier: "high",
+        image: "https://tr.rbxcdn.com/180DAY-7114b0ad6050b37eeecefe238138b4f0/420/420/Image/Webp/noFilter",
         numericValue: 230000
     },
     {
@@ -186,8 +185,7 @@ const ITEMS = [
     },
     {
         name: "Penguin Dance",
-        notice: "This item may be returning to the game, be careful if trading for it",
-        value: "187.5K", range: "[N/A]", stability: "Doing Well", demand: 6,
+        value: "187.5K", range: "[N/A]", stability: "Unstable", demand: 5,
         rarityScore: 5, rarity: "Limited",
         origin: "Robux Pack", tier: "high",
         image: "https://tr.rbxcdn.com/180DAY-3d1dec4970d91a70f714bad890137e41/420/420/Image/Webp/noFilter",
@@ -202,22 +200,22 @@ const ITEMS = [
         numericValue: 180000
     },
     {
+        name: "Float",
+        value: "175K", range: "[N/A]", stability: "Doing Well", demand: 5,
+        rarityScore: 5, rarity: "Limited",
+        origin: "Robux Pack", tier: "high",
+        image: "https://tr.rbxcdn.com/180DAY-54d520be01198073c66893158ca6c3a0/420/420/Image/Webp/noFilter",
+        numericValue: 175000
+    },
+    {
         name: "MATSbxb Developer Set",
         stability: "Underpaid", demand: 3,
         rarityScore: 4, rarity: "Limited",
         origin: "Robux Pack", tier: "high", isDual: true,
         items: [
-            { name: "MATSbxb Card", value: "175K", image: "/images/matscardfix.png", numericValue: 175000 },
-            { name: "MATSbxb Frame", value: "47.5K", image: "https://tr.rbxcdn.com/180DAY-b860f0eb2d9ef0633796818c6c87d27b/420/420/Image/Png/noFilter", numericValue: 47500 }
+            { name: "MATSbxb Card", value: "165K", image: "/images/matscardfix.png", numericValue: 165000 },
+            { name: "MATSbxb Frame", value: "42.5K", image: "https://tr.rbxcdn.com/180DAY-b860f0eb2d9ef0633796818c6c87d27b/420/420/Image/Png/noFilter", numericValue: 42500 }
         ]
-    },
-    {
-        name: "Float",
-        value: "172.5K", range: "[N/A]", stability: "Doing Well", demand: 5,
-        rarityScore: 5, rarity: "Limited",
-        origin: "Robux Pack", tier: "high",
-        image: "https://tr.rbxcdn.com/180DAY-54d520be01198073c66893158ca6c3a0/420/420/Image/Webp/noFilter",
-        numericValue: 172500
     },
     {
         name: "WC26 Trophy Celebration",
@@ -237,11 +235,10 @@ const ITEMS = [
     },
     {
         name: "Penguin Slide",
-        notice: "This item may be returning to the game, be careful if trading for it",
-        value: "152.5K", range: "[N/A]", stability: "Stable", demand: 5,
+        value: "152.5K", range: "[N/A]", stability: "Unstable", demand: 5,
         rarityScore: 5, rarity: "Limited",
         origin: "Robux Pack", tier: "high",
-        image: "/images/PenguinSlide.png",
+        image: "https://tr.rbxcdn.com/180DAY-83183faeca6714bcd6130fa695a78d31/420/420/Image/Webp/noFilter",
         numericValue: 152500
     },
     {
@@ -557,7 +554,6 @@ const ITEMS = [
     { 
         name: "Golden Gloves", 
         value: "65K", range: "[N/A]", stability: "Stable", 
-        new: true, 
         demand: 3, rarityScore: 6, 
         rarity: "Limited", origin: "Gold Pack", 
         tier: "mid", 
@@ -584,7 +580,6 @@ const ITEMS = [
     { 
         name: "Roast Turkey Ball", 
         value: "50K", range: "[N/A]", stability: "Fluctuating", 
-        new: true, 
         demand: 3, rarityScore: 6, 
         rarity: "Limited", origin: "Gold Pack", 
         tier: "mid", 
@@ -771,7 +766,7 @@ const ITEMS = [
     {
         name: "Prestige Soccer Shoes",
         value: "22.5K", range: "[N/A]", stability: "Stable", demand: 3,
-        rarityScore: 3, rarity: "Limited", new: true,
+        rarityScore: 3, rarity: "Limited",
         origin: "Gold Pack", tier: "low",
         image: "/images/prshoes.png",
         numericValue: 22500
@@ -790,14 +785,6 @@ const ITEMS = [
         rarityScore: 3, rarity: "Legendary",
         origin: "adidas Event", tier: "low",
         image: "https://tr.rbxcdn.com/180DAY-ce219eff72405cee76c3947bfeeb1296/420/420/Image/Webp/noFilter",
-        numericValue: 20000
-    },
-    {
-        name: "Sunset Palms Soccer Shoes",
-        value: "20K", range: "[N/A]", stability: "Stable", demand: 2,
-        rarityScore: 5, rarity: "Limited", new: true,
-        origin: "Robux Pack", tier: "low",
-        image: "/images/sunsetpalms.png",
         numericValue: 20000
     },
     {
@@ -826,22 +813,20 @@ const ITEMS = [
         numericValue: 20000
     },
     {
+        name: "Sunset Palms Soccer Shoes",
+        value: "17.5K", range: "[N/A]", stability: "Stable", demand: 2,
+        rarityScore: 5, rarity: "Limited",
+        origin: "Robux Pack", tier: "low",
+        image: "/images/sunsetpalms.png",
+        numericValue: 17500
+    },
+    {
         name: "Unfinished Business",
         value: "17.5K", range: "[N/A]", stability: "Stable", demand: 2,
         rarityScore: 2, rarity: "Limited",
         origin: "Robux Item", tier: "low",
         image: "/images/unfinished.png",
         numericValue: 17500
-    }, 
-    { 
-        name: "Turkey Egg Ball", 
-        value: "15K", range: "[N/A]", stability: "Fluctuating", 
-        new: true, 
-        demand: 3, rarityScore: 5, 
-        rarity: "Limited", origin: "Gold Pack", 
-        tier: "low", 
-        image: "/images/turkeyegg.png", 
-        numericValue: 15000
     }, 
     {
         name: "Silver Champion Band [B]",
@@ -889,14 +874,15 @@ const ITEMS = [
             { name: "Thanksgiving Frame", value: "12.5K", image: "https://tr.rbxcdn.com/180DAY-843c637b2614ca4638bb377d812f51c6/420/420/Image/Webp/noFilter", numericValue: 12500 }
         ] 
     },
-    {
-        name: "Prestige Wristband",
-        value: "12.5K", range: "[N/A]", stability: "Stable", demand: 3,
-        rarityScore: 3, rarity: "Limited", new: true,
-        origin: "Gold Pack", tier: "low",
-        image: "/images/pwristband.png",
+    { 
+        name: "Turkey Egg Ball", 
+        value: "12.5K", range: "[N/A]", stability: "Fluctuating", 
+        demand: 3, rarityScore: 5, 
+        rarity: "Limited", origin: "Gold Pack", 
+        tier: "low", 
+        image: "/images/turkeyegg.png", 
         numericValue: 12500
-    },
+    }, 
     {
         name: "ESP Sagrada Crown",
         value: "12K", range: "[N/A]", stability: "Stable", demand: 2,
@@ -904,6 +890,14 @@ const ITEMS = [
         origin: "ESP WC Event", tier: "low",
         image: "/images/sagrada.png",
         numericValue: 12000
+    },
+    {
+        name: "Prestige Wristband",
+        value: "10K", range: "[N/A]", stability: "Stable", demand: 3,
+        rarityScore: 3, rarity: "Limited",
+        origin: "Gold Pack", tier: "low",
+        image: "/images/pwristband.png",
+        numericValue: 10000
     },
     {
         name: "Fur Cape",
@@ -972,23 +966,6 @@ const ITEMS = [
         numericValue: 8000
     },
     {
-        name: "Rudolph",
-        customId: "15508332594",
-        value: "7.5K", range: "[N/A]", stability: "Stable", demand: 3,
-        rarityScore: 2, rarity: "Exotic",
-        origin: "1.0 SLS Reward", tier: "low",
-        image: "https://tr.rbxcdn.com/180DAY-3b46430b8a8741f6182e446ae267b219/420/420/Image/Webp/noFilter",
-        numericValue: 7500
-    },
-    {
-        name: "Prestige Shades",
-        value: "7K", range: "[N/A]", stability: "Stable", demand: 2,
-        rarityScore: 3, rarity: "Limited", new: true,
-        origin: "Gold Pack", tier: "low",
-        image: "/images/pshades.png",
-        numericValue: 7000
-    },
-    {
         name: "Crimson Gaze",
         value: "6.5K", range: "[N/A]", stability: "Unstable", demand: 3,
         rarityScore: 3, rarity: "Power",
@@ -1054,6 +1031,14 @@ const ITEMS = [
         numericValue: 5000
     },
     {
+        name: "Prestige Shades",
+        value: "4.5K", range: "[N/A]", stability: "Stable", demand: 2,
+        rarityScore: 3, rarity: "Limited",
+        origin: "Gold Pack", tier: "low",
+        image: "/images/pshades.png",
+        numericValue: 4500
+    },
+    {
         name: "Scythe Spin",
         value: "4.5K", range: "[N/A]", stability: "Stable", demand: 2,
         rarityScore: 1, rarity: "Exotic",
@@ -1083,11 +1068,11 @@ const ITEMS = [
 // 1.5 TOKEN CALCULATIONS
 // =============================================================
 function getTokenMultiplier(numericValue) {
-    if (numericValue >= 849000) return 7.5;
-    if (numericValue >= 185000) return 6.5;
-    if (numericValue >= 165000) return 5.75;
+    if (numericValue >= 849000) return 7.25;
+    if (numericValue >= 185000) return 6.25;
+    if (numericValue >= 170000) return 5.5;
     if (numericValue >= 130000) return 5;
-    if (numericValue >= 100001) return 4.35;
+    if (numericValue >= 100001) return 4.8;
     if (numericValue >= 64999) return 3.25;
     if (numericValue >= 37001) return 3.15;
     if (numericValue >= 33001) return 3.1;
@@ -1096,7 +1081,7 @@ function getTokenMultiplier(numericValue) {
 
 const TOKEN_ICON = "https://tr.rbxcdn.com/180DAY-856c7b5695f735c2580bd299923d1a42/420/420/Image/Png/noFilter";
 const TOKEN_EMOJI = "🪙";
-const LAST_UPDATED = "Dec 7, 2026";
+const LAST_UPDATED = "Dec 8, 2026";
 
 const CUSTOM_TOKEN_VALUES = {
     "Kawaii Card": 178750,
