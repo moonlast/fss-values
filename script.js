@@ -5,6 +5,95 @@
 //   rarity: "Power" | "Limited" | "Exotic" | "Legendary" | "Epic" | "Uncommon" | "Common"
 //   rarityScore: 1-10
 const ITEMS = [
+        // ===== CONTENT CREATOR GIFTS =====
+    {
+        name: "Bmydodo's Creator Gift",
+        value: "O/C", range: "[N/A]", stability: "Rising", demand: 8,
+        rarityScore: 10, rarity: "Legendary",
+        origin: "Content Creator Gift", tier: "ccgift",
+        image: "/images/bmygift.png",
+        numericValue: 0
+    },
+    {
+        name: "ZAP's Creator Gift",
+        value: "O/C", range: "[N/A]", stability: "Overpaid", demand: 7,
+        rarityScore: 10, rarity: "Legendary",
+        origin: "Content Creator Gift", tier: "ccgift",
+        image: "https://tr.rbxcdn.com/180DAY-19c7accae9802b76c3b9f82e7ed3ce64/420/420/Image/Webp/noFilter",
+        numericValue: 0
+    },
+    {
+        name: "Klyx's Creator Gift",
+        value: "O/C", range: "[N/A]", stability: "Doing Well", demand: 6,
+        rarityScore: 10, rarity: "Legendary",
+        origin: "Content Creator Gift", tier: "ccgift",
+        image: "https://tr.rbxcdn.com/180DAY-d8588c974e70b99ff96319d90ea99bd9/420/420/Image/Webp/noFilter",
+        numericValue: 0
+    },
+    {
+        name: "Hemix's Creator Gift",
+        value: "O/C", range: "[N/A]", stability: "Doing Well", demand: 6,
+        rarityScore: 10, rarity: "Legendary",
+        origin: "Content Creator Gift", tier: "ccgift",
+        image: "https://tr.rbxcdn.com/180DAY-fac781ed31eacac14e60e3e7be57e2cf/420/420/Image/Webp/noFilter",
+        numericValue: 0
+    },
+    {
+        name: "Ryan's Creator Gift",
+        value: "215K", range: "[N/A]", stability: "Doing Well", demand: 7,
+        rarityScore: 7, rarity: "Legendary",
+        origin: "Content Creator Gift", tier: "ccgift",
+        image: "https://tr.rbxcdn.com/180DAY-b6e10691e8e77bfdeff10084b64aebda/420/420/Image/Webp/noFilter",
+        numericValue: 215000
+    },
+    {
+        name: "Axizxn's Creator Gift",
+        value: "125K", range: "[N/A]", stability: "Doing Well", demand: 5,
+        rarityScore: 6, rarity: "Legendary",
+        origin: "Content Creator Gift", tier: "ccgift",
+        image: "https://tr.rbxcdn.com/180DAY-880f66ff2058a4a69f810d3cd5a2b85d/420/420/Image/Webp/noFilter",
+        numericValue: 125000
+    },
+    {
+        name: "Mgamer's Creator Gift",
+        value: "115K", range: "[N/A]", stability: "Stable", demand: 5,
+        rarityScore: 6, rarity: "Legendary",
+        origin: "Content Creator Gift", tier: "ccgift",
+        image: "https://tr.rbxcdn.com/180DAY-b2067fa940182e168f83afded27e065a/420/420/Image/Webp/noFilter",
+        numericValue: 115000
+    },
+    {
+        name: "Shadow's Creator Gift",
+        value: "85K", range: "[N/A]", stability: "Doing Well", demand: 5,
+        rarityScore: 6, rarity: "Legendary",
+        origin: "Content Creator Gift", tier: "ccgift",
+        image: "/images/shadowgift.png",
+        numericValue: 85000
+    },
+    {
+        name: "Dioz's Creator Gift",
+        value: "N/A", range: "[N/A]", stability: "", demand: 0,
+        rarityScore: 0, rarity: "Legendary",
+        origin: "Content Creator Gift", tier: "ccgift",
+        image: "https://tr.rbxcdn.com/180DAY-67e9fec263d996115b8036acb2047ae2/420/420/Image/Webp/noFilter",
+        numericValue: 0
+    },
+    {
+        name: "Janky's Creator Gift",
+        value: "N/A", range: "[N/A]", stability: "", demand: 0,
+        rarityScore: 0, rarity: "Legendary",
+        origin: "Content Creator Gift", tier: "ccgift",
+        image: "https://tr.rbxcdn.com/180DAY-dc3c866fe647d3ecc06b73e7c5df4a5e/420/420/Image/Webp/noFilter",
+        numericValue: 0
+    },
+    {
+        name: "Tuttletree's Creator Gift",
+        value: "N/A", range: "[N/A]", stability: "", demand: 0,
+        rarityScore: 0, rarity: "Legendary",
+        origin: "Content Creator Gift", tier: "ccgift",
+        image: "/images/tuttlegift.png",
+        numericValue: 0
+    },
     // ===== TIER 4 (DEV) =====
     {
         name: "FCWC Back Trophy",
@@ -133,15 +222,6 @@ const ITEMS = [
         image: "/images/orange.png",
         numericValue: 235000
     },
-    { 
-        name: "Prestige Ball Skin", 
-        value: "235K", range: "[N/A]", stability: "Stable", 
-        demand: 3, rarityScore: 7, 
-        rarity: "Limited", origin: "Gold Pack", 
-        tier: "high", 
-        image: "/images/pball.png", 
-        numericValue: 235000
-    }, 
     {
         name: "Pumpkin Wristband",
         value: "235K", range: "[N/A]", stability: "Stable", demand: 3,
@@ -185,12 +265,21 @@ const ITEMS = [
     },
     {
         name: "Penguin Dance",
-        value: "187.5K", range: "[N/A]", stability: "Unstable", demand: 5,
+        value: "187.5K", range: "[N/A]", stability: "Doing Well", demand: 5,
         rarityScore: 5, rarity: "Limited",
         origin: "Robux Pack", tier: "high",
         image: "https://tr.rbxcdn.com/180DAY-3d1dec4970d91a70f714bad890137e41/420/420/Image/Webp/noFilter",
         numericValue: 187500
     },
+    { 
+        name: "Prestige Ball Skin", 
+        value: "185K", range: "[N/A]", stability: "Unstable", 
+        demand: 3, rarityScore: 7, 
+        rarity: "Limited", origin: "Gold Pack", 
+        tier: "high", 
+        image: "/images/pball.png", 
+        numericValue: 185000
+    }, 
     {
         name: "Sunbathing",
         value: "180K", range: "[N/A]", stability: "Underpaid", demand: 3,
@@ -235,7 +324,7 @@ const ITEMS = [
     },
     {
         name: "Penguin Slide",
-        value: "152.5K", range: "[N/A]", stability: "Unstable", demand: 5,
+        value: "152.5K", range: "[N/A]", stability: "Stable", demand: 5,
         rarityScore: 5, rarity: "Limited",
         origin: "Robux Pack", tier: "high",
         image: "https://tr.rbxcdn.com/180DAY-83183faeca6714bcd6130fa695a78d31/420/420/Image/Webp/noFilter",
@@ -1174,6 +1263,7 @@ function renderItems(filterTier = 'all', filterStab = 'all', search = '') {
     const lowGrid = document.getElementById('lowGrid');
     const secretGrid = document.getElementById('secretGrid');
     const collectorGrid = document.getElementById('collectorGrid');
+    const ccgiftGrid = document.getElementById('ccgiftGrid');
 
     if (!tier4Grid || !highGrid || !midGrid || !lowGrid) return;
 
@@ -1184,6 +1274,7 @@ function renderItems(filterTier = 'all', filterStab = 'all', search = '') {
     lowGrid.innerHTML = '';
     if (secretGrid) secretGrid.innerHTML = '';
     if (collectorGrid) collectorGrid.innerHTML = '';
+    if (ccgiftGrid) ccgiftGrid.innerHTML = '';
 
     const searchLower = search.toLowerCase().trim();
 
@@ -1203,6 +1294,7 @@ function renderItems(filterTier = 'all', filterStab = 'all', search = '') {
     const mid = filtered.filter(i => i.tier === 'mid');
     const low = filtered.filter(i => i.tier === 'low');
     const collector = filtered.filter(i => i.tier === 'collector');
+    const ccgift = filtered.filter(i => i.tier === 'ccgift');
 
     const newTierSection = document.getElementById('newTier');
     if (newTierSection) {
@@ -1211,6 +1303,11 @@ function renderItems(filterTier = 'all', filterStab = 'all', search = '') {
 
     if (newGrid) newItems.forEach(item => newGrid.appendChild(createCard(item)));
     tier4.forEach(item => tier4Grid.appendChild(createCard(item)));
+    if (ccgiftGrid) {
+        ccgift.forEach(item => ccgiftGrid.appendChild(createCard(item)));
+        const ccgiftSection = document.getElementById('ccgiftTier');
+        if (ccgiftSection) ccgiftSection.style.display = ccgift.length === 0 ? 'none' : 'block';
+    }
     high.forEach(item => highGrid.appendChild(createCard(item)));
     mid.forEach(item => midGrid.appendChild(createCard(item)));
     low.forEach(item => lowGrid.appendChild(createCard(item)));

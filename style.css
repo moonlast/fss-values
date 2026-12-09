@@ -1737,3 +1737,7 @@ body {
 .calc-set-stack .set-card { top: 5%; left: 5%; z-index: 1; }
 .calc-set-stack .set-frame { bottom: 5%; right: 5%; z-index: 2; }
 .calc-grid-item .item-qty-badge { z-index: 3; }
+
+/* ===== CONTENT CREATOR GIFTS ===== */
+.tier-ccgift .tier-heading { color: #4de0c1; }
+[data-theme="light"] .tier-ccgift .tier-heading { color: #0e8f76; }
