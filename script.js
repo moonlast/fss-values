@@ -40,11 +40,11 @@ const ITEMS = [
     },
     {
         name: "Ryan's Creator Gift",
-        value: "215K", range: "[N/A]", stability: "Doing Well", demand: 7,
+        value: "225K", range: "[N/A]", stability: "Doing Well", demand: 7,
         rarityScore: 7, rarity: "Legendary",
         origin: "Content Creator Gift", tier: "ccgift",
         image: "https://tr.rbxcdn.com/180DAY-b6e10691e8e77bfdeff10084b64aebda/420/420/Image/Webp/noFilter",
-        numericValue: 215000
+        numericValue: 225000
     },
     {
         name: "Axizxn's Creator Gift",
@@ -64,11 +64,11 @@ const ITEMS = [
     },
     {
         name: "Shadow's Creator Gift",
-        value: "85K", range: "[N/A]", stability: "Doing Well", demand: 5,
+        value: "75K", range: "[N/A]", stability: "Doing Well", demand: 5,
         rarityScore: 6, rarity: "Legendary",
         origin: "Content Creator Gift", tier: "ccgift",
         image: "/images/shadowgift.png",
-        numericValue: 85000
+        numericValue: 75000
     },
     {
         name: "Dioz's Creator Gift",
@@ -92,6 +92,14 @@ const ITEMS = [
         rarityScore: 0, rarity: "Legendary",
         origin: "Content Creator Gift", tier: "ccgift",
         image: "/images/tuttlegift.png",
+        numericValue: 0
+    },
+    {
+        name: "Mr.Paulus's Creator Gift",
+        value: "N/A", range: "[N/A]", stability: "", demand: 0,
+        rarityScore: 0, rarity: "Legendary",
+        origin: "Content Creator Gift", tier: "ccgift",
+        image: "https://tr.rbxcdn.com/180DAY-7b9195ac16605a19a651e907c920c57f/420/420/Image/Webp/noFilter",
         numericValue: 0
     },
     // ===== TIER 4 (DEV) =====
