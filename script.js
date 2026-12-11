@@ -15,36 +15,44 @@ const ITEMS = [
         numericValue: 0
     },
     {
-        name: "ZAP's Creator Gift",
-        value: "O/C", range: "[N/A]", stability: "Overpaid", demand: 7,
-        rarityScore: 10, rarity: "Legendary",
-        origin: "Content Creator Gift", tier: "ccgift",
-        image: "https://tr.rbxcdn.com/180DAY-19c7accae9802b76c3b9f82e7ed3ce64/420/420/Image/Webp/noFilter",
-        numericValue: 0
-    },
-    {
-        name: "Klyx's Creator Gift",
-        value: "O/C", range: "[N/A]", stability: "Doing Well", demand: 6,
-        rarityScore: 10, rarity: "Legendary",
+        name: "Kylx's Creator Gift",
+        value: "500K", range: "[N/A]", stability: "Doing Well", demand: 6,
+        rarityScore: 9, rarity: "Legendary",
         origin: "Content Creator Gift", tier: "ccgift",
         image: "https://tr.rbxcdn.com/180DAY-d8588c974e70b99ff96319d90ea99bd9/420/420/Image/Webp/noFilter",
-        numericValue: 0
+        numericValue: 500000
+    },
+    {
+        name: "ZAP's Creator Gift",
+        value: "435K", range: "[N/A]", stability: "Overpaid", demand: 7,
+        rarityScore: 8, rarity: "Legendary",
+        origin: "Content Creator Gift", tier: "ccgift",
+        image: "https://tr.rbxcdn.com/180DAY-19c7accae9802b76c3b9f82e7ed3ce64/420/420/Image/Webp/noFilter",
+        numericValue: 435000
     },
     {
         name: "Hemix's Creator Gift",
-        value: "O/C", range: "[N/A]", stability: "Doing Well", demand: 6,
-        rarityScore: 10, rarity: "Legendary",
+        value: "365K", range: "[N/A]", stability: "Doing Well", demand: 5,
+        rarityScore: 8, rarity: "Legendary",
         origin: "Content Creator Gift", tier: "ccgift",
         image: "https://tr.rbxcdn.com/180DAY-fac781ed31eacac14e60e3e7be57e2cf/420/420/Image/Webp/noFilter",
-        numericValue: 0
+        numericValue: 365000
     },
     {
         name: "Ryan's Creator Gift",
-        value: "225K", range: "[N/A]", stability: "Doing Well", demand: 7,
+        value: "250K", range: "[N/A]", stability: "Doing Well", demand: 7,
         rarityScore: 7, rarity: "Legendary",
         origin: "Content Creator Gift", tier: "ccgift",
         image: "https://tr.rbxcdn.com/180DAY-b6e10691e8e77bfdeff10084b64aebda/420/420/Image/Webp/noFilter",
-        numericValue: 225000
+        numericValue: 250000
+    },
+    {
+        name: "Janky's Creator Gift",
+        value: "250K", range: "[N/A]", stability: "Doing Well", demand: 6,
+        rarityScore: 7, rarity: "Legendary",
+        origin: "Content Creator Gift", tier: "ccgift",
+        image: "https://tr.rbxcdn.com/180DAY-dc3c866fe647d3ecc06b73e7c5df4a5e/420/420/Image/Webp/noFilter",
+        numericValue: 250000
     },
     {
         name: "Axizxn's Creator Gift",
@@ -56,19 +64,19 @@ const ITEMS = [
     },
     {
         name: "Mgamer's Creator Gift",
-        value: "115K", range: "[N/A]", stability: "Stable", demand: 5,
+        value: "120K", range: "[N/A]", stability: "Stable", demand: 5,
         rarityScore: 6, rarity: "Legendary",
         origin: "Content Creator Gift", tier: "ccgift",
         image: "https://tr.rbxcdn.com/180DAY-b2067fa940182e168f83afded27e065a/420/420/Image/Webp/noFilter",
-        numericValue: 115000
+        numericValue: 120000
     },
     {
         name: "Shadow's Creator Gift",
-        value: "75K", range: "[N/A]", stability: "Doing Well", demand: 5,
+        value: "70K", range: "[N/A]", stability: "Doing Well", demand: 5,
         rarityScore: 6, rarity: "Legendary",
         origin: "Content Creator Gift", tier: "ccgift",
         image: "/images/shadowgift.png",
-        numericValue: 75000
+        numericValue: 70000
     },
     {
         name: "Dioz's Creator Gift",
@@ -76,14 +84,6 @@ const ITEMS = [
         rarityScore: 0, rarity: "Legendary",
         origin: "Content Creator Gift", tier: "ccgift",
         image: "https://tr.rbxcdn.com/180DAY-67e9fec263d996115b8036acb2047ae2/420/420/Image/Webp/noFilter",
-        numericValue: 0
-    },
-    {
-        name: "Janky's Creator Gift",
-        value: "N/A", range: "[N/A]", stability: "", demand: 0,
-        rarityScore: 0, rarity: "Legendary",
-        origin: "Content Creator Gift", tier: "ccgift",
-        image: "https://tr.rbxcdn.com/180DAY-dc3c866fe647d3ecc06b73e7c5df4a5e/420/420/Image/Webp/noFilter",
         numericValue: 0
     },
     {
@@ -122,13 +122,6 @@ const ITEMS = [
         ]
     },
     {
-        name: "Developer's Wristband",
-        value: "1.75M", range: "[N/A]", stability: "Overpaid", demand: 6,
-        rarityScore: 9, rarity: "Exotic",
-        origin: "Being Developer", tier: "tier4",
-        image: "/images/devband.png", numericValue: 1750000
-    },
-    {
         name: "Bunny Set",
         stability: "Rising", demand: 7,
         rarityScore: 10, rarity: "Exotic",
@@ -137,6 +130,13 @@ const ITEMS = [
             { name: "Bunny Card", value: "1.55M", image: "https://tr.rbxcdn.com/180DAY-8ac467d583734ca4d8101a8b87171758/420/420/Image/Webp/noFilter", numericValue: 1550000 },
             { name: "Bunny Frame", value: "1.55M", image: "https://tr.rbxcdn.com/180DAY-0c33b2d8786b0bbf6ab9d0292905f6ea/420/420/Image/Png/noFilter", numericValue: 1550000 }
         ]
+    },
+    {
+        name: "Developer's Wristband",
+        value: "1.5M", range: "[N/A]", stability: "Stable", demand: 4,
+        rarityScore: 9, rarity: "Exotic",
+        origin: "Being Developer", tier: "tier4",
+        image: "/images/devband.png", numericValue: 1500000
     },
     {
         name: "LMT Set",
@@ -1178,7 +1178,7 @@ function getTokenMultiplier(numericValue) {
 
 const TOKEN_ICON = "https://tr.rbxcdn.com/180DAY-856c7b5695f735c2580bd299923d1a42/420/420/Image/Png/noFilter";
 const TOKEN_EMOJI = "🪙";
-const LAST_UPDATED = "Dec 9, 2026";
+const LAST_UPDATED = "Dec 11, 2026";
 
 const CUSTOM_TOKEN_VALUES = {
     "Kawaii Card": 178750,
