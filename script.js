@@ -15,20 +15,20 @@ const ITEMS = [
         numericValue: 0
     },
     {
-        name: "Kylx's Creator Gift",
-        value: "500K", range: "[N/A]", stability: "Doing Well", demand: 6,
-        rarityScore: 9, rarity: "Legendary",
-        origin: "Content Creator Gift", tier: "ccgift",
-        image: "https://tr.rbxcdn.com/180DAY-d8588c974e70b99ff96319d90ea99bd9/420/420/Image/Webp/noFilter",
-        numericValue: 500000
-    },
-    {
         name: "ZAP's Creator Gift",
         value: "435K", range: "[N/A]", stability: "Overpaid", demand: 7,
         rarityScore: 8, rarity: "Legendary",
         origin: "Content Creator Gift", tier: "ccgift",
         image: "https://tr.rbxcdn.com/180DAY-19c7accae9802b76c3b9f82e7ed3ce64/420/420/Image/Webp/noFilter",
         numericValue: 435000
+    },
+    {
+        name: "Kylx's Creator Gift",
+        value: "400K", range: "[N/A]", stability: "Doing Well", demand: 6,
+        rarityScore: 8, rarity: "Legendary",
+        origin: "Content Creator Gift", tier: "ccgift",
+        image: "https://tr.rbxcdn.com/180DAY-d8588c974e70b99ff96319d90ea99bd9/420/420/Image/Webp/noFilter",
+        numericValue: 400000
     },
     {
         name: "Hemix's Creator Gift",
