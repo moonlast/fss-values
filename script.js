@@ -247,21 +247,22 @@ const ITEMS = [
         numericValue: 235000
     },
     {
-        name: "Party Time",
-        customId: "99571085238770",
-        value: "230K", range: "[N/A]", stability: "Unstable", demand: 3,
-        rarityScore: 6, rarity: "Legendary",
-        origin: "Limited Quantity Code", tier: "high",
-        image: "https://tr.rbxcdn.com/180DAY-7114b0ad6050b37eeecefe238138b4f0/420/420/Image/Webp/noFilter",
-        numericValue: 230000
-    },
-    {
         name: "WC26 Backwards Celebration",
-        value: "210K", range: "[N/A]", stability: "Doing Well", demand: 6,
+        value: "215K", range: "[N/A]", stability: "Doing Well", demand: 6,
         rarityScore: 5, rarity: "Limited",
         origin: "Robux Pack", tier: "high",
         image: "https://tr.rbxcdn.com/180DAY-978cff2d7d7ab20ce9287b76a3c8be24/420/420/Image/Webp/noFilter",
-        numericValue: 210000
+        numericValue: 215000
+    },
+    {
+        name: "Party Time",
+        notice: "⚠️ This item is confirmed to be returning to the game, it is advised to avoid trading for it.",
+        customId: "99571085238770",
+        value: "200K", range: "[N/A]", stability: "Unstable", demand: 3,
+        rarityScore: 6, rarity: "Legendary",
+        origin: "Limited Quantity Code", tier: "high",
+        image: "https://tr.rbxcdn.com/180DAY-7114b0ad6050b37eeecefe238138b4f0/420/420/Image/Webp/noFilter",
+        numericValue: 200000
     },
     {
         name: "Devil's Gift",
