@@ -219,7 +219,7 @@ const ITEMS = [
         tier: "high", isDual: true,
         items: [
             { name: "EzraArcanum Card", value: "345K", image: "/images/ezracard.png", numericValue: 345000 },
-            { name: "EzraArcanum Frame", value: "125K", image: "https://tr.rbxcdn.com/180DAY-dad68af46443efec664427e770fb9192/420/420/Image/Png/noFilter", numericValue: 125000 }
+            { name: "EzraArcanum Frame", value: "120K", image: "https://tr.rbxcdn.com/180DAY-dad68af46443efec664427e770fb9192/420/420/Image/Png/noFilter", numericValue: 120000 }
         ] 
     },
     {
@@ -297,6 +297,14 @@ const ITEMS = [
         numericValue: 175000
     },
     {
+        name: "WC26 Trophy Celebration",
+        value: "162.5K", range: "[N/A]", stability: "Stable", demand: 4,
+        rarityScore: 5, rarity: "Limited",
+        origin: "Robux Pack", tier: "high",
+        image: "https://tr.rbxcdn.com/180DAY-4e200221c73296ecf8a01099565b13bd/420/420/Image/Png/noFilter",
+        numericValue: 162500
+    },
+    {
         name: "MATSbxb Developer Set",
         stability: "Stable", demand: 3,
         rarityScore: 4, rarity: "Limited",
@@ -305,14 +313,6 @@ const ITEMS = [
             { name: "MATSbxb Card", value: "160K", image: "/images/matscardfix.png", numericValue: 160000 },
             { name: "MATSbxb Frame", value: "39.5K", image: "https://tr.rbxcdn.com/180DAY-b860f0eb2d9ef0633796818c6c87d27b/420/420/Image/Png/noFilter", numericValue: 39500 }
         ]
-    },
-    {
-        name: "WC26 Trophy Celebration",
-        value: "162.5K", range: "[N/A]", stability: "Stable", demand: 4,
-        rarityScore: 5, rarity: "Limited",
-        origin: "Robux Pack", tier: "high",
-        image: "https://tr.rbxcdn.com/180DAY-4e200221c73296ecf8a01099565b13bd/420/420/Image/Png/noFilter",
-        numericValue: 162500
     },
     {
         name: "Telamon's Chicken Hat",
