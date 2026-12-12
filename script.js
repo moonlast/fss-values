@@ -218,51 +218,41 @@ const ITEMS = [
         rarity: "Limited", origin: "Gold Pack & Free Pack", 
         tier: "high", isDual: true,
         items: [
-            { name: "EzraArcanum Card", value: "315K", image: "/images/ezracard.png", numericValue: 315000 },
-            { name: "EzraArcanum Frame", value: "115K", image: "https://tr.rbxcdn.com/180DAY-dad68af46443efec664427e770fb9192/420/420/Image/Png/noFilter", numericValue: 115000 }
+            { name: "EzraArcanum Card", value: "345K", image: "/images/ezracard.png", numericValue: 345000 },
+            { name: "EzraArcanum Frame", value: "125K", image: "https://tr.rbxcdn.com/180DAY-dad68af46443efec664427e770fb9192/420/420/Image/Png/noFilter", numericValue: 125000 }
         ] 
     },
     {
         name: "Orange Dance",
-        value: "235K", range: "[N/A]", stability: "Doing Well", demand: 7,
+        value: "237.5K", range: "[N/A]", stability: "Doing Well", demand: 7,
         rarityScore: 5, rarity: "Limited",
         origin: "Robux Pack", tier: "high",
         image: "/images/orange.png",
-        numericValue: 235000
-    },
-    {
-        name: "Pumpkin Wristband",
-        value: "235K", range: "[N/A]", stability: "Stable", demand: 3,
-        rarityScore: 7, rarity: "Limited",
-        origin: "Limited Quantity Code", tier: "high",
-        image: "/images/pumpkinband.png",
-        numericValue: 235000
+        numericValue: 237500
     },
     {
         name: "Ghosdeeri",
-        value: "235K", range: "[N/A]", stability: "Stable", demand: 4,
+        value: "237.5K", range: "[N/A]", stability: "Stable", demand: 4,
         rarityScore: 6, rarity: "Exotic",
         origin: "Mystic Pack", tier: "high",
         image: "https://tr.rbxcdn.com/180DAY-82ce43f5ffad45ef29697754aa98d5f3/420/420/Hat/Webp/noFilter",
-        numericValue: 235000
+        numericValue: 237500
+    },
+    {
+        name: "Pumpkin Wristband",
+        value: "230K", range: "[N/A]", stability: "Stable", demand: 3,
+        rarityScore: 7, rarity: "Limited",
+        origin: "Limited Quantity Code", tier: "high",
+        image: "/images/pumpkinband.png",
+        numericValue: 230000
     },
     {
         name: "WC26 Backwards Celebration",
-        value: "215K", range: "[N/A]", stability: "Doing Well", demand: 6,
+        value: "217.5K", range: "[N/A]", stability: "Doing Well", demand: 6,
         rarityScore: 5, rarity: "Limited",
         origin: "Robux Pack", tier: "high",
         image: "https://tr.rbxcdn.com/180DAY-978cff2d7d7ab20ce9287b76a3c8be24/420/420/Image/Webp/noFilter",
-        numericValue: 215000
-    },
-    {
-        name: "Party Time",
-        notice: "⚠️ This item is confirmed to be returning to the game, it is advised to avoid trading for it.",
-        customId: "99571085238770",
-        value: "200K", range: "[N/A]", stability: "Unstable", demand: 3,
-        rarityScore: 6, rarity: "Legendary",
-        origin: "Limited Quantity Code", tier: "high",
-        image: "https://tr.rbxcdn.com/180DAY-7114b0ad6050b37eeecefe238138b4f0/420/420/Image/Webp/noFilter",
-        numericValue: 200000
+        numericValue: 217500
     },
     {
         name: "Devil's Gift",
@@ -273,6 +263,16 @@ const ITEMS = [
         numericValue: 195000
     },
     {
+        name: "Party Time",
+        notice: "⚠️ This item is confirmed to be returning to the game, it is advised to avoid trading for it.",
+        customId: "99571085238770",
+        value: "190K", range: "[N/A]", stability: "Unstable", demand: 2,
+        rarityScore: 6, rarity: "Legendary",
+        origin: "Limited Quantity Code", tier: "high",
+        image: "https://tr.rbxcdn.com/180DAY-7114b0ad6050b37eeecefe238138b4f0/420/420/Image/Webp/noFilter",
+        numericValue: 190000
+    },
+    {
         name: "Penguin Dance",
         value: "187.5K", range: "[N/A]", stability: "Doing Well", demand: 5,
         rarityScore: 5, rarity: "Limited",
@@ -281,30 +281,21 @@ const ITEMS = [
         numericValue: 187500
     },
     {
-        name: "Sunbathing",
-        value: "180K", range: "[N/A]", stability: "Underpaid", demand: 3,
-        rarityScore: 7, rarity: "Limited", new: true,
-        origin: "Robux Pack", tier: "high",
-        image: "/images/sunbathing.png",
-        numericValue: 180000
-    },
-    {
         name: "Float",
-        value: "175K", range: "[N/A]", stability: "Doing Well", demand: 5,
+        value: "180K", range: "[N/A]", stability: "Doing Well", demand: 5,
         rarityScore: 5, rarity: "Limited",
         origin: "Robux Pack", tier: "high",
         image: "https://tr.rbxcdn.com/180DAY-54d520be01198073c66893158ca6c3a0/420/420/Image/Webp/noFilter",
+        numericValue: 180000
+    },
+    {
+        name: "Sunbathing",
+        value: "175K", range: "[N/A]", stability: "Stable", demand: 3,
+        rarityScore: 7, rarity: "Limited", new: true,
+        origin: "Robux Pack", tier: "high",
+        image: "/images/sunbathing.png",
         numericValue: 175000
     },
-    { 
-        name: "Prestige Ball Skin", 
-        value: "170K", range: "[N/A]", stability: "Unstable", 
-        demand: 3, rarityScore: 7, 
-        rarity: "Limited", origin: "Gold Pack", 
-        tier: "high", 
-        image: "/images/pball.png", 
-        numericValue: 170000
-    }, 
     {
         name: "MATSbxb Developer Set",
         stability: "Underpaid", demand: 3,
@@ -347,6 +338,15 @@ const ITEMS = [
         image: "https://tr.rbxcdn.com/180DAY-e332d112e5b4a3dc5d99db76c0b5452b/420/420/Image/Webp/noFilter",
         numericValue: 147500
     },
+    { 
+        name: "Prestige Ball Skin", 
+        value: "140K", range: "[N/A]", stability: "Underpaid", 
+        demand: 3, rarityScore: 7, 
+        rarity: "Limited", origin: "Gold Pack", 
+        tier: "high", 
+        image: "/images/pball.png", 
+        numericValue: 140000
+    }, 
     {
         name: "Crown of Opulentum",
         value: "140K", range: "[N/A]", stability: "Underpaid", demand: 1,
@@ -1188,7 +1188,7 @@ function getTokenMultiplier(numericValue) {
 
 const TOKEN_ICON = "https://tr.rbxcdn.com/180DAY-856c7b5695f735c2580bd299923d1a42/420/420/Image/Png/noFilter";
 const TOKEN_EMOJI = "🪙";
-const LAST_UPDATED = "Dec 12, 2026";
+const LAST_UPDATED = "Dec 13, 2026";
 
 const CUSTOM_TOKEN_VALUES = {
     "Kawaii Card": 178750,
