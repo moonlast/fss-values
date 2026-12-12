@@ -56,7 +56,7 @@ const ITEMS = [
     },
     {
         name: "Kylx's Creator Gift",
-        value: "165K", range: "[N/A]", stability: "Doing Well", demand: 6,
+        value: "165K", range: "[N/A]", stability: "Stable", demand: 4,
         rarityScore: 8, rarity: "Legendary",
         origin: "Content Creator Gift", tier: "ccgift",
         image: "https://tr.rbxcdn.com/180DAY-d8588c974e70b99ff96319d90ea99bd9/420/420/Image/Webp/noFilter",
