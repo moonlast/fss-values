@@ -280,15 +280,6 @@ const ITEMS = [
         image: "https://tr.rbxcdn.com/180DAY-3d1dec4970d91a70f714bad890137e41/420/420/Image/Webp/noFilter",
         numericValue: 187500
     },
-    { 
-        name: "Prestige Ball Skin", 
-        value: "185K", range: "[N/A]", stability: "Unstable", 
-        demand: 3, rarityScore: 7, 
-        rarity: "Limited", origin: "Gold Pack", 
-        tier: "high", 
-        image: "/images/pball.png", 
-        numericValue: 185000
-    }, 
     {
         name: "Sunbathing",
         value: "180K", range: "[N/A]", stability: "Underpaid", demand: 3,
@@ -305,6 +296,15 @@ const ITEMS = [
         image: "https://tr.rbxcdn.com/180DAY-54d520be01198073c66893158ca6c3a0/420/420/Image/Webp/noFilter",
         numericValue: 175000
     },
+    { 
+        name: "Prestige Ball Skin", 
+        value: "170K", range: "[N/A]", stability: "Unstable", 
+        demand: 3, rarityScore: 7, 
+        rarity: "Limited", origin: "Gold Pack", 
+        tier: "high", 
+        image: "/images/pball.png", 
+        numericValue: 170000
+    }, 
     {
         name: "MATSbxb Developer Set",
         stability: "Underpaid", demand: 3,
