@@ -68,7 +68,7 @@ const ITEMS = [
         rarityScore: 6, rarity: "Legendary",
         origin: "Content Creator Gift", tier: "ccgift",
         image: "https://tr.rbxcdn.com/180DAY-880f66ff2058a4a69f810d3cd5a2b85d/420/420/Image/Webp/noFilter",
-        numericValue: 125000
+        numericValue: 115000
     },
     {
         name: "Shadow's Creator Gift",
