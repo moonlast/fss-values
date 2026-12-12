@@ -754,6 +754,14 @@ const ITEMS = [
         numericValue: 35000
     },
     {
+        name: "T-Rex",
+        value: "35K", range: "[N/A]", stability: "Doing Well", demand: 3,
+        rarityScore: 3, rarity: "Epic",
+        origin: "Prehistoric Battlepass", tier: "mid",
+        image: "https://tr.rbxcdn.com/180DAY-bdeb6a2f9b3a226ef9f2dd9becee3067/420/420/Image/Webp/noFilter",
+        numericValue: 35000
+    },
+    {
         name: "Leaves Set",
         stability: "Stable", demand: 2,
         rarityScore: 4, rarity: "Epic",
@@ -764,11 +772,12 @@ const ITEMS = [
         ]
     },
     {
-        name: "T-Rex",
+        name: "Wrap Tackle",
         value: "33.5K", range: "[N/A]", stability: "Doing Well", demand: 3,
-        rarityScore: 3, rarity: "Epic",
-        origin: "Prehistoric Battlepass", tier: "mid",
-        image: "https://tr.rbxcdn.com/180DAY-bdeb6a2f9b3a226ef9f2dd9becee3067/420/420/Image/Webp/noFilter",
+        new: true,
+        rarityScore: 2, rarity: "Limited",
+        origin: "Robux Item", tier: "mid",
+        image: "/images/wraptackle.png",
         numericValue: 33500
     },
     {
@@ -1172,8 +1181,8 @@ function getTokenMultiplier(numericValue) {
     if (numericValue >= 130000) return 5;
     if (numericValue >= 100001) return 4.8;
     if (numericValue >= 64999) return 3.25;
-    if (numericValue >= 37001) return 3.15;
-    if (numericValue >= 33001) return 3.1;
+    if (numericValue >= 36000) return 3.15;
+    if (numericValue >= 33000) return 2.9;
     return 2.25;
 }
 
