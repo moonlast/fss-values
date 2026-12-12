@@ -24,11 +24,11 @@ const ITEMS = [
     },
     {
         name: "Kylx's Creator Gift",
-        value: "400K", range: "[N/A]", stability: "Doing Well", demand: 6,
+        value: "390K", range: "[N/A]", stability: "Doing Well", demand: 6,
         rarityScore: 8, rarity: "Legendary",
         origin: "Content Creator Gift", tier: "ccgift",
         image: "https://tr.rbxcdn.com/180DAY-d8588c974e70b99ff96319d90ea99bd9/420/420/Image/Webp/noFilter",
-        numericValue: 400000
+        numericValue: 390000
     },
     {
         name: "Hemix's Creator Gift",
@@ -55,14 +55,6 @@ const ITEMS = [
         numericValue: 250000
     },
     {
-        name: "Axizxn's Creator Gift",
-        value: "125K", range: "[N/A]", stability: "Doing Well", demand: 5,
-        rarityScore: 6, rarity: "Legendary",
-        origin: "Content Creator Gift", tier: "ccgift",
-        image: "https://tr.rbxcdn.com/180DAY-880f66ff2058a4a69f810d3cd5a2b85d/420/420/Image/Webp/noFilter",
-        numericValue: 125000
-    },
-    {
         name: "Mgamer's Creator Gift",
         value: "120K", range: "[N/A]", stability: "Stable", demand: 5,
         rarityScore: 6, rarity: "Legendary",
@@ -71,12 +63,20 @@ const ITEMS = [
         numericValue: 120000
     },
     {
+        name: "Axizxn's Creator Gift",
+        value: "115K", range: "[N/A]", stability: "Doing Well", demand: 5,
+        rarityScore: 6, rarity: "Legendary",
+        origin: "Content Creator Gift", tier: "ccgift",
+        image: "https://tr.rbxcdn.com/180DAY-880f66ff2058a4a69f810d3cd5a2b85d/420/420/Image/Webp/noFilter",
+        numericValue: 125000
+    },
+    {
         name: "Shadow's Creator Gift",
-        value: "70K", range: "[N/A]", stability: "Doing Well", demand: 5,
+        value: "65K", range: "[N/A]", stability: "Doing Well", demand: 5,
         rarityScore: 6, rarity: "Legendary",
         origin: "Content Creator Gift", tier: "ccgift",
         image: "/images/shadowgift.png",
-        numericValue: 70000
+        numericValue: 65000
     },
     {
         name: "Dioz's Creator Gift",
@@ -1179,7 +1179,7 @@ function getTokenMultiplier(numericValue) {
 
 const TOKEN_ICON = "https://tr.rbxcdn.com/180DAY-856c7b5695f735c2580bd299923d1a42/420/420/Image/Png/noFilter";
 const TOKEN_EMOJI = "🪙";
-const LAST_UPDATED = "Dec 11, 2026";
+const LAST_UPDATED = "Dec 12, 2026";
 
 const CUSTOM_TOKEN_VALUES = {
     "Kawaii Card": 178750,
