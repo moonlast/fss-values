@@ -298,7 +298,7 @@ const ITEMS = [
     },
     {
         name: "MATSbxb Developer Set",
-        stability: "Underpaid", demand: 3,
+        stability: "Stable", demand: 3,
         rarityScore: 4, rarity: "Limited",
         origin: "Robux Pack", tier: "high", isDual: true,
         items: [
