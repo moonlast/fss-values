@@ -23,12 +23,12 @@ const ITEMS = [
         numericValue: 435000
     },
     {
-        name: "Kylx's Creator Gift",
-        value: "390K", range: "[N/A]", stability: "Doing Well", demand: 6,
+        name: "Tuttletree's Creator Gift",
+        value: "410K", range: "[N/A]", stability: "Doing Well", demand: 5,
         rarityScore: 8, rarity: "Legendary",
         origin: "Content Creator Gift", tier: "ccgift",
-        image: "https://tr.rbxcdn.com/180DAY-d8588c974e70b99ff96319d90ea99bd9/420/420/Image/Webp/noFilter",
-        numericValue: 390000
+        image: "/images/tuttlegift.png",
+        numericValue: 410000
     },
     {
         name: "Hemix's Creator Gift",
@@ -53,6 +53,14 @@ const ITEMS = [
         origin: "Content Creator Gift", tier: "ccgift",
         image: "https://tr.rbxcdn.com/180DAY-dc3c866fe647d3ecc06b73e7c5df4a5e/420/420/Image/Webp/noFilter",
         numericValue: 250000
+    },
+    {
+        name: "Kylx's Creator Gift",
+        value: "165K", range: "[N/A]", stability: "Doing Well", demand: 6,
+        rarityScore: 8, rarity: "Legendary",
+        origin: "Content Creator Gift", tier: "ccgift",
+        image: "https://tr.rbxcdn.com/180DAY-d8588c974e70b99ff96319d90ea99bd9/420/420/Image/Webp/noFilter",
+        numericValue: 165000
     },
     {
         name: "Mgamer's Creator Gift",
@@ -84,14 +92,6 @@ const ITEMS = [
         rarityScore: 0, rarity: "Legendary",
         origin: "Content Creator Gift", tier: "ccgift",
         image: "https://tr.rbxcdn.com/180DAY-67e9fec263d996115b8036acb2047ae2/420/420/Image/Webp/noFilter",
-        numericValue: 0
-    },
-    {
-        name: "Tuttletree's Creator Gift",
-        value: "N/A", range: "[N/A]", stability: "", demand: 0,
-        rarityScore: 0, rarity: "Legendary",
-        origin: "Content Creator Gift", tier: "ccgift",
-        image: "/images/tuttlegift.png",
         numericValue: 0
     },
     {
@@ -311,8 +311,8 @@ const ITEMS = [
         rarityScore: 4, rarity: "Limited",
         origin: "Robux Pack", tier: "high", isDual: true,
         items: [
-            { name: "MATSbxb Card", value: "165K", image: "/images/matscardfix.png", numericValue: 165000 },
-            { name: "MATSbxb Frame", value: "42.5K", image: "https://tr.rbxcdn.com/180DAY-b860f0eb2d9ef0633796818c6c87d27b/420/420/Image/Png/noFilter", numericValue: 42500 }
+            { name: "MATSbxb Card", value: "160K", image: "/images/matscardfix.png", numericValue: 160000 },
+            { name: "MATSbxb Frame", value: "39.5K", image: "https://tr.rbxcdn.com/180DAY-b860f0eb2d9ef0633796818c6c87d27b/420/420/Image/Png/noFilter", numericValue: 39500 }
         ]
     },
     {
@@ -722,12 +722,12 @@ const ITEMS = [
     },
     {
         name: "Penguin Tackle",
-        value: "38.5K", range: "[N/A]", stability: "Doing Well", demand: 4,
+        value: "36.5K", range: "[N/A]", stability: "Doing Well", demand: 5,
         new: true,
         rarityScore: 2, rarity: "Limited",
         origin: "Robux Item", tier: "mid",
         image: "/images/PenguinTackle.png",
-        numericValue: 38500
+        numericValue: 36500
     },
     {
         name: "Grinch Shoes",
@@ -762,6 +762,15 @@ const ITEMS = [
         numericValue: 35000
     },
     {
+        name: "Wrap Tackle",
+        value: "34.5K", range: "[N/A]", stability: "Doing Well", demand: 4,
+        new: true,
+        rarityScore: 2, rarity: "Limited",
+        origin: "Robux Item", tier: "mid",
+        image: "/images/wraptackle.png",
+        numericValue: 34500
+    },
+    {
         name: "Leaves Set",
         stability: "Stable", demand: 2,
         rarityScore: 4, rarity: "Epic",
@@ -770,15 +779,6 @@ const ITEMS = [
             { name: "Leaves Card", value: "33.5K", image: "https://tr.rbxcdn.com/180DAY-2b5cde95564906b08473d1bbfbafd938/420/420/Image/Webp/noFilter", numericValue: 33500 },
             { name: "Leaves Frame", value: "37K", image: "https://tr.rbxcdn.com/180DAY-acace68531049c2d38efc4504e62147b/420/420/Image/Png/noFilter", numericValue: 37000 }
         ]
-    },
-    {
-        name: "Wrap Tackle",
-        value: "33.5K", range: "[N/A]", stability: "Doing Well", demand: 3,
-        new: true,
-        rarityScore: 2, rarity: "Limited",
-        origin: "Robux Item", tier: "mid",
-        image: "/images/wraptackle.png",
-        numericValue: 33500
     },
     {
         name: "Rivalry Dribble",
