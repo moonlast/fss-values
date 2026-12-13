@@ -649,15 +649,6 @@ const ITEMS = [
             { name: "Kawaii Frame", value: "45K", image: "https://tr.rbxcdn.com/180DAY-fe88ec3178eaec8fe6faac886c7c9b0d/420/420/Image/Png/noFilter", numericValue: 45000 }
         ]
     },
-    { 
-        name: "Golden Gloves", 
-        value: "65K", range: "[N/A]", stability: "Stable", 
-        demand: 3, rarityScore: 6, 
-        rarity: "Limited", origin: "Gold Pack", 
-        tier: "mid", 
-        image: "/images/pgloves.png", 
-        numericValue: 65000
-    }, 
     {
         name: "Are You Lost?",
         customId: "134959834418523",
@@ -692,6 +683,15 @@ const ITEMS = [
         image: "https://tr.rbxcdn.com/180DAY-20fa459c08ff31fdfb37ea8b91027760/420/420/Image/Webp/noFilter",
         numericValue: 47500
     },
+    { 
+        name: "Golden Gloves", 
+        value: "45K", range: "[N/A]", stability: "Stable", 
+        demand: 2, rarityScore: 6, 
+        rarity: "Limited", origin: "Gold Pack", 
+        tier: "mid", 
+        image: "/images/pgloves.png", 
+        numericValue: 45000
+    }, 
     {
         name: "WC26 Argentina Sun Card",
         value: "45K", range: "[N/A]", stability: "Stable", demand: 3,
@@ -760,15 +760,6 @@ const ITEMS = [
         origin: "Prehistoric Battlepass", tier: "mid",
         image: "https://tr.rbxcdn.com/180DAY-bdeb6a2f9b3a226ef9f2dd9becee3067/420/420/Image/Webp/noFilter",
         numericValue: 35000
-    },
-    {
-        name: "Wrap Tackle",
-        value: "34.5K", range: "[N/A]", stability: "Doing Well", demand: 4,
-        new: true,
-        rarityScore: 2, rarity: "Limited",
-        origin: "Robux Item", tier: "mid",
-        image: "/images/wraptackle.png",
-        numericValue: 34500
     },
     {
         name: "Leaves Set",
@@ -861,6 +852,15 @@ const ITEMS = [
         origin: "1.0 SLS Clans Reward", tier: "low",
         image: "/images/goldl.png",
         numericValue: 27500
+    },
+    {
+        name: "Wrap Tackle",
+        value: "25K", range: "[N/A]", stability: "Doing Well", demand: 4,
+        new: true,
+        rarityScore: 2, rarity: "Limited",
+        origin: "Robux Item", tier: "low",
+        image: "/images/wraptackle.png",
+        numericValue: 25000
     },
     {
         name: "Gold Champion Band [R]",
