@@ -8,6 +8,7 @@ const ITEMS = [
         // ===== CONTENT CREATOR GIFTS =====
     {
         name: "Bmydodo's Creator Gift",
+        notice: "🌪️ Item in the gift is a Dribble",
         value: "O/C", range: "[N/A]", stability: "Rising", demand: 8,
         rarityScore: 10, rarity: "Legendary",
         origin: "Content Creator Gift", tier: "ccgift",
@@ -16,6 +17,7 @@ const ITEMS = [
     },
     {
         name: "ZAP's Creator Gift",
+        notice: "🃏 Item in the gift is a Card Set",
         value: "435K", range: "[N/A]", stability: "Overpaid", demand: 7,
         rarityScore: 8, rarity: "Legendary",
         origin: "Content Creator Gift", tier: "ccgift",
@@ -24,6 +26,7 @@ const ITEMS = [
     },
     {
         name: "Hemix's Creator Gift",
+        notice: "🎵 Item in the gift is a Goal Theme",
         value: "365K", range: "[N/A]", stability: "Doing Well", demand: 5,
         rarityScore: 8, rarity: "Legendary",
         origin: "Content Creator Gift", tier: "ccgift",
@@ -32,7 +35,7 @@ const ITEMS = [
     },
     {
         name: "Tuttletree's Creator Gift",
-        notice: "Value may be inaccurate, this item will have ~20-30 copies",
+        notice: "🎵 Value may be inaccurate, this item will have ~20-30 copies. Item in the gift is a Goal Theme",
         value: "300K", range: "[N/A]", stability: "Doing Well", demand: 5,
         rarityScore: 8, rarity: "Legendary",
         origin: "Content Creator Gift", tier: "ccgift",
@@ -41,6 +44,7 @@ const ITEMS = [
     },
     {
         name: "Ryan's Creator Gift",
+        notice: "🎵 Item in the gift is a Goal Theme",
         value: "250K", range: "[N/A]", stability: "Doing Well", demand: 7,
         rarityScore: 7, rarity: "Legendary",
         origin: "Content Creator Gift", tier: "ccgift",
@@ -49,6 +53,7 @@ const ITEMS = [
     },
     {
         name: "Janky's Creator Gift",
+        notice: "🎩 Item in the gift is an Accessory",
         value: "250K", range: "[N/A]", stability: "Doing Well", demand: 6,
         rarityScore: 7, rarity: "Legendary",
         origin: "Content Creator Gift", tier: "ccgift",
@@ -57,6 +62,7 @@ const ITEMS = [
     },
     {
         name: "Kylx's Creator Gift",
+        notice: "🃏 Item in the gift is a Card Set",
         value: "165K", range: "[N/A]", stability: "Stable", demand: 4,
         rarityScore: 7, rarity: "Legendary",
         origin: "Content Creator Gift", tier: "ccgift",
@@ -65,6 +71,7 @@ const ITEMS = [
     },
     {
         name: "Mgamer's Creator Gift",
+        notice: "👟 Item in the gift is Shoes",
         value: "120K", range: "[N/A]", stability: "Stable", demand: 5,
         rarityScore: 6, rarity: "Legendary",
         origin: "Content Creator Gift", tier: "ccgift",
@@ -73,6 +80,7 @@ const ITEMS = [
     },
     {
         name: "Axizxn's Creator Gift",
+        notice: "🎩 Item in the gift is an Accessory",
         value: "85K", range: "[N/A]", stability: "Doing Well", demand: 4,
         rarityScore: 4, rarity: "Legendary",
         origin: "Content Creator Gift", tier: "ccgift",
@@ -81,6 +89,7 @@ const ITEMS = [
     },
     {
         name: "Shadow's Creator Gift",
+        notice: "🃏 Item in the gift is a Card Set",
         value: "65K", range: "[N/A]", stability: "Doing Well", demand: 5,
         rarityScore: 4, rarity: "Legendary",
         origin: "Content Creator Gift", tier: "ccgift",
