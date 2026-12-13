@@ -57,7 +57,7 @@ const ITEMS = [
     {
         name: "Kylx's Creator Gift",
         value: "165K", range: "[N/A]", stability: "Stable", demand: 4,
-        rarityScore: 8, rarity: "Legendary",
+        rarityScore: 7, rarity: "Legendary",
         origin: "Content Creator Gift", tier: "ccgift",
         image: "https://tr.rbxcdn.com/180DAY-d8588c974e70b99ff96319d90ea99bd9/420/420/Image/Webp/noFilter",
         numericValue: 165000
@@ -72,16 +72,16 @@ const ITEMS = [
     },
     {
         name: "Axizxn's Creator Gift",
-        value: "115K", range: "[N/A]", stability: "Doing Well", demand: 5,
-        rarityScore: 6, rarity: "Legendary",
+        value: "85K", range: "[N/A]", stability: "Doing Well", demand: 4,
+        rarityScore: 4, rarity: "Legendary",
         origin: "Content Creator Gift", tier: "ccgift",
         image: "https://tr.rbxcdn.com/180DAY-880f66ff2058a4a69f810d3cd5a2b85d/420/420/Image/Webp/noFilter",
-        numericValue: 115000
+        numericValue: 85000
     },
     {
         name: "Shadow's Creator Gift",
         value: "65K", range: "[N/A]", stability: "Doing Well", demand: 5,
-        rarityScore: 6, rarity: "Legendary",
+        rarityScore: 4, rarity: "Legendary",
         origin: "Content Creator Gift", tier: "ccgift",
         image: "/images/shadowgift.png",
         numericValue: 65000
