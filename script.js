@@ -650,6 +650,15 @@ const ITEMS = [
         ]
     },
     {
+        name: "Giant Stomp",
+        new: true,
+        value: "60K", range: "[N/A]", stability: "Unstable", demand: 3,
+        rarityScore: 4, rarity: "Limited",
+        origin: "Robux Pack", tier: "mid",
+        image: "/images/giantstomp.png",
+        numericValue: 60000
+    },
+    {
         name: "Are You Lost?",
         customId: "134959834418523",
         value: "60K", range: "[N/A]", stability: "Stable", demand: 2,
@@ -738,6 +747,16 @@ const ITEMS = [
         numericValue: 37500
     },
     {
+        name: "Leaves Set",
+        stability: "Stable", demand: 2,
+        rarityScore: 4, rarity: "Epic",
+        origin: "Prehistoric Battlepass", tier: "mid", isDual: true,
+        items: [
+            { name: "Leaves Card", value: "33.5K", image: "https://tr.rbxcdn.com/180DAY-2b5cde95564906b08473d1bbfbafd938/420/420/Image/Webp/noFilter", numericValue: 33500 },
+            { name: "Leaves Frame", value: "37K", image: "https://tr.rbxcdn.com/180DAY-acace68531049c2d38efc4504e62147b/420/420/Image/Png/noFilter", numericValue: 37000 }
+        ]
+    },
+    {
         name: "Fallen Angel Mantle",
         value: "36.5K", range: "[N/A]", stability: "Stable", demand: 2,
         rarityScore: 5, rarity: "Limited",
@@ -760,16 +779,6 @@ const ITEMS = [
         origin: "Prehistoric Battlepass", tier: "mid",
         image: "https://tr.rbxcdn.com/180DAY-bdeb6a2f9b3a226ef9f2dd9becee3067/420/420/Image/Webp/noFilter",
         numericValue: 35000
-    },
-    {
-        name: "Leaves Set",
-        stability: "Stable", demand: 2,
-        rarityScore: 4, rarity: "Epic",
-        origin: "Prehistoric Battlepass", tier: "mid", isDual: true,
-        items: [
-            { name: "Leaves Card", value: "33.5K", image: "https://tr.rbxcdn.com/180DAY-2b5cde95564906b08473d1bbfbafd938/420/420/Image/Webp/noFilter", numericValue: 33500 },
-            { name: "Leaves Frame", value: "37K", image: "https://tr.rbxcdn.com/180DAY-acace68531049c2d38efc4504e62147b/420/420/Image/Png/noFilter", numericValue: 37000 }
-        ]
     },
     {
         name: "Rivalry Dribble",
