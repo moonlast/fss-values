@@ -23,20 +23,21 @@ const ITEMS = [
         numericValue: 435000
     },
     {
-        name: "Tuttletree's Creator Gift",
-        value: "410K", range: "[N/A]", stability: "Doing Well", demand: 5,
-        rarityScore: 8, rarity: "Legendary",
-        origin: "Content Creator Gift", tier: "ccgift",
-        image: "/images/tuttlegift.png",
-        numericValue: 410000
-    },
-    {
         name: "Hemix's Creator Gift",
         value: "365K", range: "[N/A]", stability: "Doing Well", demand: 5,
         rarityScore: 8, rarity: "Legendary",
         origin: "Content Creator Gift", tier: "ccgift",
         image: "https://tr.rbxcdn.com/180DAY-fac781ed31eacac14e60e3e7be57e2cf/420/420/Image/Webp/noFilter",
         numericValue: 365000
+    },
+    {
+        name: "Tuttletree's Creator Gift",
+        notice: "Value may be inaccurate, this item will have ~20-30 copies",
+        value: "300K", range: "[N/A]", stability: "Doing Well", demand: 5,
+        rarityScore: 8, rarity: "Legendary",
+        origin: "Content Creator Gift", tier: "ccgift",
+        image: "/images/tuttlegift.png",
+        numericValue: 300000
     },
     {
         name: "Ryan's Creator Gift",
