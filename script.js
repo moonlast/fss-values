@@ -52,15 +52,6 @@ const ITEMS = [
         numericValue: 250000
     },
     {
-        name: "Janky's Creator Gift",
-        notice: "🎩 Item in the gift is an Accessory",
-        value: "250K", range: "[N/A]", stability: "Doing Well", demand: 6,
-        rarityScore: 7, rarity: "Legendary",
-        origin: "Content Creator Gift", tier: "ccgift",
-        image: "https://tr.rbxcdn.com/180DAY-dc3c866fe647d3ecc06b73e7c5df4a5e/420/420/Image/Webp/noFilter",
-        numericValue: 250000
-    },
-    {
         name: "Kylx's Creator Gift",
         notice: "🃏 Item in the gift is a Card Set",
         value: "165K", range: "[N/A]", stability: "Stable", demand: 4,
@@ -68,6 +59,15 @@ const ITEMS = [
         origin: "Content Creator Gift", tier: "ccgift",
         image: "https://tr.rbxcdn.com/180DAY-d8588c974e70b99ff96319d90ea99bd9/420/420/Image/Webp/noFilter",
         numericValue: 165000
+    },
+    {
+        name: "Janky's Creator Gift",
+        notice: "🎩 Item in the gift is an Accessory",
+        value: "140K", range: "[N/A]", stability: "Doing Well", demand: 6,
+        rarityScore: 5, rarity: "Legendary",
+        origin: "Content Creator Gift", tier: "ccgift",
+        image: "https://tr.rbxcdn.com/180DAY-dc3c866fe647d3ecc06b73e7c5df4a5e/420/420/Image/Webp/noFilter",
+        numericValue: 140000
     },
     {
         name: "Mgamer's Creator Gift",
@@ -257,20 +257,20 @@ const ITEMS = [
         numericValue: 230000
     },
     {
+        name: "Devil's Gift",
+        value: "220K", range: "[N/A]", stability: "Overpaid", demand: 5,
+        rarityScore: 6, rarity: "Exotic",
+        origin: "Limited Quantity Code", tier: "high",
+        image: "https://tr.rbxcdn.com/180DAY-4694b2e973dce652ac90d2956beca69b/420/420/Model/Webp/noFilter",
+        numericValue: 220000
+    },
+    {
         name: "WC26 Backwards Celebration",
         value: "217.5K", range: "[N/A]", stability: "Doing Well", demand: 6,
         rarityScore: 5, rarity: "Limited",
         origin: "Robux Pack", tier: "high",
         image: "https://tr.rbxcdn.com/180DAY-978cff2d7d7ab20ce9287b76a3c8be24/420/420/Image/Webp/noFilter",
         numericValue: 217500
-    },
-    {
-        name: "Devil's Gift",
-        value: "195K", range: "[N/A]", stability: "Overpaid", demand: 5,
-        rarityScore: 6, rarity: "Exotic",
-        origin: "Limited Quantity Code", tier: "high",
-        image: "https://tr.rbxcdn.com/180DAY-4694b2e973dce652ac90d2956beca69b/420/420/Model/Webp/noFilter",
-        numericValue: 195000
     },
     {
         name: "Party Time",
@@ -284,11 +284,11 @@ const ITEMS = [
     },
     {
         name: "Penguin Dance",
-        value: "187.5K", range: "[N/A]", stability: "Doing Well", demand: 5,
+        value: "192.5K", range: "[N/A]", stability: "Doing Well", demand: 5,
         rarityScore: 5, rarity: "Limited",
         origin: "Robux Pack", tier: "high",
         image: "https://tr.rbxcdn.com/180DAY-3d1dec4970d91a70f714bad890137e41/420/420/Image/Webp/noFilter",
-        numericValue: 187500
+        numericValue: 192500
     },
     {
         name: "Float",
