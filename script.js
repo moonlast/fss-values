@@ -1294,6 +1294,46 @@ function setCollectorOpen(open, remember = true) {
 }
 
 // =============================================================
+// SORT ITEMS BY VALUE (including dual-item sets)
+// =============================================================
+
+function getItemSortValue(item) {
+    // For sets, use the highest value among their cards/frames
+    if (item.isDual && Array.isArray(item.items)) {
+        return Math.max(
+            0,
+            ...item.items.map(part => Number(part.numericValue) || 0)
+        );
+    }
+
+    return Number(item.numericValue) || 0;
+}
+
+function isOCItem(item) {
+    // A set is O/C only if all its parts are O/C
+    if (item.isDual && Array.isArray(item.items)) {
+        return item.items.length > 0 &&
+            item.items.every(part =>
+                String(part.value ?? '').trim().toUpperCase() === 'O/C'
+            );
+    }
+
+    return String(item.value ?? '').trim().toUpperCase() === 'O/C';
+}
+
+function sortItemsByValue(a, b) {
+    const aOC = isOCItem(a);
+    const bOC = isOCItem(b);
+
+    // O/C items always come first
+    if (aOC && !bOC) return -1;
+    if (!aOC && bOC) return 1;
+
+    // Otherwise, highest value first
+    return getItemSortValue(b) - getItemSortValue(a);
+}
+
+// =============================================================
 // RENDER ITEMS
 // =============================================================
 function renderItems(filterTier = 'all', filterStab = 'all', search = '') {
@@ -1337,17 +1377,14 @@ function renderItems(filterTier = 'all', filterStab = 'all', search = '') {
     const collector = filtered.filter(i => i.tier === 'collector');
     const ccgift = filtered.filter(i => i.tier === 'ccgift');
 
-    // Sort items from highest value to lowest value
-const sortByValue = (a, b) =>
-    (Number(b.numericValue) || 0) - (Number(a.numericValue) || 0);
-
-newItems.sort(sortByValue);
-tier4.sort(sortByValue);
-high.sort(sortByValue);
-mid.sort(sortByValue);
-low.sort(sortByValue);
-collector.sort(sortByValue);
-ccgift.sort(sortByValue);
+// Sort items by value, with O/C items and sets always first
+newItems.sort(sortItemsByValue);
+tier4.sort(sortItemsByValue);
+high.sort(sortItemsByValue);
+mid.sort(sortItemsByValue);
+low.sort(sortItemsByValue);
+collector.sort(sortItemsByValue);
+ccgift.sort(sortItemsByValue);
 
     const newTierSection = document.getElementById('newTier');
     if (newTierSection) {
@@ -1376,9 +1413,7 @@ ccgift.sort(sortByValue);
             const matchSearch = !searchLower || item.name.toLowerCase().includes(searchLower);
             return matchSearch;
         });
-        secretFiltered.sort((a, b) =>
-            (Number(b.numericValue) || 0) - (Number(a.numericValue) || 0)
-        );
+        secretFiltered.sort(sortItemsByValue);
         secretFiltered.forEach(item => secretGrid.appendChild(createCard(item)));
     }
 }
@@ -1817,7 +1852,7 @@ function renderModalItems(search = '') {
         );
     }
 
-    filtered.sort((a, b) => b.numericValue - a.numericValue);
+    filtered.sort(sortItemsByValue);
 
     const labels = isSecretSearch ? [] : CALC_LABELS.filter(l =>
         !searchLower || l.name.toLowerCase().includes(searchLower)
