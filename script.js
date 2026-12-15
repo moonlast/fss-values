@@ -1,10 +1,14 @@
+// Set this to the deployed fss-admin Worker URL after the Worker is updated.
+// Example: https://fss-admin.YOUR-SUBDOMAIN.workers.dev/api/public-data
+const FSS_PUBLIC_API_URL = "https://fss-admin.topkek7999.workers.dev/api/public-data";
+
 // =============================================================
 // 1. DATA
 // =============================================================
 // Each item uses BOTH:
 //   rarity: "Power" | "Limited" | "Exotic" | "Legendary" | "Epic" | "Uncommon" | "Common"
 //   rarityScore: 1-10
-const ITEMS = [
+let ITEMS = [
         // ===== CONTENT CREATOR GIFTS =====
     {
         name: "Bmydodo's Creator Gift",
@@ -1183,7 +1187,17 @@ const ITEMS = [
 // =============================================================
 // 1.5 TOKEN CALCULATIONS
 // =============================================================
+let TOKEN_TIERS = null;
+
 function getTokenMultiplier(numericValue) {
+    // Prefer the token thresholds published from the admin panel/database.
+    if (TOKEN_TIERS && Array.isArray(TOKEN_TIERS.tiers)) {
+        for (const tier of TOKEN_TIERS.tiers) {
+            if (numericValue >= Number(tier.min)) return Number(tier.multiplier);
+        }
+        return Number(TOKEN_TIERS.default ?? 1);
+    }
+    // Fallback values keep the site usable if the API is temporarily unavailable.
     if (numericValue >= 849000) return 7.25;
     if (numericValue >= 185000) return 6.25;
     if (numericValue >= 170000) return 5.5;
@@ -1197,9 +1211,9 @@ function getTokenMultiplier(numericValue) {
 
 const TOKEN_ICON = "https://tr.rbxcdn.com/180DAY-856c7b5695f735c2580bd299923d1a42/420/420/Image/Png/noFilter";
 const TOKEN_EMOJI = "🪙";
-const LAST_UPDATED = "Dec 15, 2026";
+let LAST_UPDATED = "Dec 15, 2026";
 
-const CUSTOM_TOKEN_VALUES = {
+let CUSTOM_TOKEN_VALUES = {
     "Kawaii Card": 178750,
     "Kawaii Frame": 146250
 };
@@ -1252,7 +1266,7 @@ function getRarityClass(rarityString) {
 // =============================================================
 // 3. SECRET ITEMS
 // =============================================================
-const SECRET_ITEMS = [
+let SECRET_ITEMS = [
     // { name: "Helicopter Flip ☠️", value: "50M", range: "[N/A]", stability: "Rising", fire: true, new: true, demand: 999, rarityScore: 10, rarity: "Limited", origin: "idk", tier: "secret", image: "/images/helicopterflip.png", numericValue: 50000000 },
     // { name: "FCWC Shoes RGB", value: "50M", range: "[N/A]", stability: "Rising", new: true, fire: true,demand: 10, rarityScore: 10, rarity: "Limited", origin: "Aura", tier: "secret", image: "/images/FCWCShoesRGBIcon.png", numericValue: 50000000}, 
     { name: "WC26 Ball Frame", value: "O/C", range: "[N/A]", stability: "Overpaid", demand: 3, rarityScore: 10, rarity: "Common", origin: "Developer Gift", tier: "secret", image: "https://tr.rbxcdn.com/180DAY-c98d4370f6f8a5181b98e69d98d57aca/420/420/Image/Webp/noFilter", numericValue: 0 },
@@ -1323,6 +1337,18 @@ function renderItems(filterTier = 'all', filterStab = 'all', search = '') {
     const collector = filtered.filter(i => i.tier === 'collector');
     const ccgift = filtered.filter(i => i.tier === 'ccgift');
 
+    // Sort items from highest value to lowest value
+const sortByValue = (a, b) =>
+    (Number(b.numericValue) || 0) - (Number(a.numericValue) || 0);
+
+newItems.sort(sortByValue);
+tier4.sort(sortByValue);
+high.sort(sortByValue);
+mid.sort(sortByValue);
+low.sort(sortByValue);
+collector.sort(sortByValue);
+ccgift.sort(sortByValue);
+
     const newTierSection = document.getElementById('newTier');
     if (newTierSection) {
         newTierSection.style.display = newItems.length === 0 ? 'none' : 'block';
@@ -1350,6 +1376,9 @@ function renderItems(filterTier = 'all', filterStab = 'all', search = '') {
             const matchSearch = !searchLower || item.name.toLowerCase().includes(searchLower);
             return matchSearch;
         });
+        secretFiltered.sort((a, b) =>
+            (Number(b.numericValue) || 0) - (Number(a.numericValue) || 0)
+        );
         secretFiltered.forEach(item => secretGrid.appendChild(createCard(item)));
     }
 }
@@ -2138,7 +2167,7 @@ document.addEventListener('keydown', function(e) {
 // =============================================================
 // 9. EVENT LISTENERS
 // =============================================================
-document.addEventListener('DOMContentLoaded', function() {
+document.addEventListener('DOMContentLoaded', async function() {
     // Theme toggle
     const themeToggle = document.getElementById('themeToggle');
     if (themeToggle) {
@@ -2213,7 +2242,35 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     }
 
-    // Render main items
+    // Load the latest values from Cloudflare D1 through the public read-only API.
+    // Existing local arrays remain as a fallback if the API cannot be reached.
+    try {
+        if (!FSS_PUBLIC_API_URL.includes("REPLACE-WITH-YOUR-WORKER-URL")) {
+            const response = await fetch(FSS_PUBLIC_API_URL, { cache: 'no-store' });
+            if (!response.ok) throw new Error(`API returned HTTP ${response.status}`);
+            const payload = await response.json();
+            if (!payload || !Array.isArray(payload.items)) throw new Error('Invalid data returned by the API');
+
+            ITEMS = payload.items.filter(item => item.tier !== 'secret');
+            SECRET_ITEMS = payload.items.filter(item => item.tier === 'secret');
+            const settings = payload.settings || {};
+            if (settings.last_updated) LAST_UPDATED = String(settings.last_updated);
+            if (settings.custom_token_values && typeof settings.custom_token_values === 'object') {
+                CUSTOM_TOKEN_VALUES = settings.custom_token_values;
+            }
+            if (settings.token_tiers && typeof settings.token_tiers === 'object') {
+                TOKEN_TIERS = settings.token_tiers;
+            }
+            updateLastUpdatedDisplay();
+            console.info(`[FSS Values] Loaded ${payload.items.length} items from Cloudflare D1.`);
+        } else {
+            console.warn('[FSS Values] Set FSS_PUBLIC_API_URL in script.js to your deployed Worker endpoint. Showing bundled fallback values.');
+        }
+    } catch (error) {
+        console.error('[FSS Values] Could not load database values; showing bundled fallback values.', error);
+    }
+
+    // Render main items after the database fetch has completed (or failed).
     renderItems('all', 'all', '');
 });
 
