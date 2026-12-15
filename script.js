@@ -45,11 +45,11 @@ const ITEMS = [
     {
         name: "Ryan's Creator Gift",
         notice: "🎵 Item in the gift is a Goal Theme",
-        value: "250K", range: "[N/A]", stability: "Doing Well", demand: 7,
+        value: "225K", range: "[N/A]", stability: "Doing Well", demand: 7,
         rarityScore: 7, rarity: "Legendary",
         origin: "Content Creator Gift", tier: "ccgift",
         image: "https://tr.rbxcdn.com/180DAY-b6e10691e8e77bfdeff10084b64aebda/420/420/Image/Webp/noFilter",
-        numericValue: 250000
+        numericValue: 225000
     },
     {
         name: "Kylx's Creator Gift",
@@ -273,16 +273,6 @@ const ITEMS = [
         numericValue: 217500
     },
     {
-        name: "Party Time",
-        notice: "⚠️ This item is confirmed to be returning to the game, it is advised to avoid trading for it.",
-        customId: "99571085238770",
-        value: "190K", range: "[N/A]", stability: "Unstable", demand: 2,
-        rarityScore: 6, rarity: "Legendary",
-        origin: "Limited Quantity Code", tier: "high",
-        image: "https://tr.rbxcdn.com/180DAY-7114b0ad6050b37eeecefe238138b4f0/420/420/Image/Webp/noFilter",
-        numericValue: 190000
-    },
-    {
         name: "Penguin Dance",
         value: "192.5K", range: "[N/A]", stability: "Doing Well", demand: 5,
         rarityScore: 5, rarity: "Limited",
@@ -480,14 +470,6 @@ const ITEMS = [
         numericValue: 37500
     },
     {
-        name: "WC26 Gold Shoes",
-        value: "35K", range: "[N/A]", stability: "Stable", demand: 4,
-        rarityScore: 5, rarity: "Epic",
-        origin: "Robux Pack", tier: "collector",
-        image: "/images/CollectorItem14.png",
-        numericValue: 35000
-    },
-    {
         name: "England Soccer Shoes",
         value: "35K", range: "[N/A]", stability: "Stable", demand: 4,
         rarityScore: 5, rarity: "Legendary",
@@ -534,6 +516,14 @@ const ITEMS = [
         origin: "Robux Pack", tier: "collector",
         image: "/images/CollectorItem13.png",
         numericValue: 32500
+    },
+    {
+        name: "WC26 Gold Shoes",
+        value: "27.5K", range: "[N/A]", stability: "Stable", demand: 4,
+        rarityScore: 4, rarity: "Epic",
+        origin: "Robux Pack", tier: "collector",
+        image: "/images/CollectorItem14.png",
+        numericValue: 27500
     },
     {
         name: "WC26 USA Headband",
@@ -1207,7 +1197,7 @@ function getTokenMultiplier(numericValue) {
 
 const TOKEN_ICON = "https://tr.rbxcdn.com/180DAY-856c7b5695f735c2580bd299923d1a42/420/420/Image/Png/noFilter";
 const TOKEN_EMOJI = "🪙";
-const LAST_UPDATED = "Dec 13, 2026";
+const LAST_UPDATED = "Dec 15, 2026";
 
 const CUSTOM_TOKEN_VALUES = {
     "Kawaii Card": 178750,
